@@ -41,7 +41,9 @@ Le manuel couvre principalement les enquêtes auprès des ménages et des indivi
 - [Chapitre 2 — Évaluation des besoins et lancement : analyse détaillée](02-ANALYSE-DES-18-CHAPITRES/chapitre-02-evaluation-besoins-lancement/analyse-detaillee.md)
 - [Chapitre 2 — Adaptation au contexte djiboutien](02-ANALYSE-DES-18-CHAPITRES/chapitre-02-evaluation-besoins-lancement/adaptation-contexte-djiboutien.md)
 - [Chapitre 2 — Exigences fonctionnelles](02-ANALYSE-DES-18-CHAPITRES/chapitre-02-evaluation-besoins-lancement/exigences-fonctionnelles.md)
+- [Chapitre 2 — Indicateurs de suivi](02-ANALYSE-DES-18-CHAPITRES/chapitre-02-evaluation-besoins-lancement/indicateurs-suivi.md)
 - [Chapitre 2 — Procédure PROC-01](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/procedure.md)
+- [Chapitre 2 — Gouvernance des décisions](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/gouvernance-des-decisions.md)
 - [Chapitre 2 — Modèles et canevas](05-OUTILS-ET-CANEVAS/chapitre-02/README.md)
 
 ## Plan des 18 chapitres
