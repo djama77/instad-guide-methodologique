@@ -13,6 +13,8 @@ Ce dossier transforme le chapitre 2 du manuel en un référentiel de travail pou
 - [Modèles et canevas](../../../05-OUTILS-ET-CANEVAS/chapitre-02/README.md)
 - [Exigences fonctionnelles](exigences-fonctionnelles.md)
 - [Correspondance GSBPM](correspondance-gsbpm.md)
+- [Indicateurs de suivi](indicateurs-suivi.md)
+- [Gouvernance des décisions](../../../03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/gouvernance-des-decisions.md)
 - [Références et statut documentaire](references.md)
 
 ## Statut
