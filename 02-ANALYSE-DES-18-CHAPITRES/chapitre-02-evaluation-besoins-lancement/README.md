@@ -9,8 +9,8 @@ Ce dossier transforme le chapitre 2 du manuel en un référentiel de travail pou
 ## Documents
 - [Analyse détaillée du chapitre](analyse-detaillee.md)
 - [Adaptation au contexte djiboutien](adaptation-contexte-djiboutien.md)
-- [Procédure opérationnelle proposée PROC-01](../../../../03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/ procedure.md)
-- [Modèles et canevas](../../../../05-OUTILS-ET-CANEVAS/chapitre-02/README.md)
+- [Procédure opérationnelle proposée PROC-01](../../../03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/procedure.md)
+- [Modèles et canevas](../../../05-OUTILS-ET-CANEVAS/chapitre-02/README.md)
 - [Exigences fonctionnelles](exigences-fonctionnelles.md)
 - [Correspondance GSBPM](correspondance-gsbpm.md)
 - [Références et statut documentaire](references.md)
