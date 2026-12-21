@@ -53,6 +53,8 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 - [Chapitre 4 — Conception des questionnaires : dossier](02-ANALYSE-DES-18-CHAPITRES/chapitre-04-conception-questionnaire/README.md)
 - [Chapitre 5 — Bases de sondage et échantillonnage : dossier](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/README.md)
 - [Chapitre 6 — Collecte des données : dossier complet](06-COLLECTE-DES-DONNEES/README.md)
+- [Chapitre 8 — Pondération : dossier méthodologique intégré](02-ANALYSE-DES-18-CHAPITRES/chapitre-08-ponderation/README.md)
+- [Chapitre 9 — Analyse statistique : dossier méthodologique proposé](02-ANALYSE-DES-18-CHAPITRES/chapitre-09-analyse-statistique/README.md)
 
 ### Procédures et outils
 - [Procédures du chapitre 2](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/procedure.md)
@@ -75,9 +77,9 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 | 4 | Conception des questionnaires, traduction et instrumentation | Dossier présent |
 | 5 | Bases de sondage et échantillonnage | Dossier présent |
 | 6 | Collecte des données | Dossier présent |
-| 7 | Traitement des données | À développer |
-| 8 | Pondération | À développer |
-| 9 | Analyse | À développer |
+| 7 | Traitement des données | Dossier préparé dans la PR n°13, non fusionnée |
+| 8 | Pondération | Dossier intégré dans main (PR n°14) |
+| 9 | Analyse | Dossier préparé dans la PR en cours, non fusionnée |
 | 10 | Diffusion | À développer |
 | 11 | Mesure de l’éducation | À développer |
 | 12 | Gouvernance et victimisation criminelle | À développer |
