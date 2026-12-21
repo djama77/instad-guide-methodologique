@@ -16,8 +16,9 @@ jobs:
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
-      - name: Vérifier les liens Markdown locaux
-        uses: lycheeverse/lychee-action@v2
+      - name: Installer Python
+        uses: actions/setup-python@v5
         with:
-          args: --offline --no-progress '**/*.md'
-          fail: true
+          python-version: "3.x"
+      - name: Vérifier les liens Markdown locaux
+        run: python scripts/check_markdown_links.py
