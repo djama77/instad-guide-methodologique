@@ -1,6 +1,6 @@
 # Registre d’avancement des livrables
 
-**État de référence :** branche `main`, après intégration du dossier du chapitre 6.  
+**État de référence :** branche `main` et dossiers en cours dans les PR ouvertes ; le chapitre 8 est intégré dans `main` (PR n°14). Les chapitres 7 et 9 sont en PR ouvertes.  
 **Statut du registre :** outil de suivi documentaire, non décision institutionnelle.
 
 ## Légende
@@ -20,8 +20,12 @@
 | 3 — Gestion des enquêtes | Partiel | Analyse, exigences, modèles opérationnels | Examiner les procédures, indicateurs, adaptation et références manquants |
 | 4 — Conception des questionnaires | Dossier présent | Analyse, adaptation, exigences, indicateurs, GSBPM, procédures et modèles | Revue transversale et contrôle des références |
 | 5 — Bases de sondage et échantillonnage | Dossier présent | Analyse, adaptation, exemple de plan, exigences, indicateurs, GSBPM, procédures et modèles | Vérifier les méthodes, formules, exemples et conditions d’application |
-| 6 — Collecte des données | Dossier présent | Analyse, adaptation, exigences, indicateurs, GSBPM, références, 9 procédures et 15 modèles | Relecture technique, harmonisation et contrôle des renvois |
-| 7 à 17 | À développer | Aucun dossier de chapitre dédié repéré dans l’arborescence auditée | Construire chaque dossier à partir de la source et de références complémentaires |
+| 6 — Collecte des données | Dossier présent | Analyse, adaptation, exigences, indicateurs, GSBPM, références, procédures et modèles | Relecture technique, harmonisation et contrôle des renvois |
+| 7 — Traitement des données | PR n°13 ouverte | Analyse, adaptation, exigences, indicateurs, procédure et canevas préparés | Revue méthodologique et intégration après décision |
+| 8 — Pondération | Intégré dans main (PR n°14) | Analyse, adaptation, exigences, indicateurs, PROC-08 et canevas | Revue méthodologique et validation institutionnelle éventuelle |
+| 9 — Analyse statistique | PR n°15 ouverte | Analyse, adaptation, exigences, indicateurs, PROC-09 et canevas préparés | Revue méthodologique et intégration après décision |
+| 10 — Diffusion | PR en cours | Analyse, adaptation, exigences, indicateurs, PROC-10 et canevas préparés | Contrôle automatique, revue méthodologique et intégration après décision |
+| 11 à 17 | À développer | Dossiers dédiés non encore réalisés dans cette séquence | Construire chaque dossier à partir de la source et de références complémentaires |
 
 ## Contrôles transversaux à effectuer
 
