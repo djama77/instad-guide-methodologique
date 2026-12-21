@@ -10,8 +10,8 @@
 2. [Adaptation proposée au contexte djiboutien](adaptation-contexte-djiboutien.md)
 3. [Exigences fonctionnelles proposées](exigences-fonctionnelles.md)
 4. [Indicateurs de qualité du traitement](indicateurs-qualite.md)
-5. [Procédure méthodologique proposée](../../../03-PROCEDURES-METHODOLOGIQUES-INSTAD/chapitre-07/README.md)
-6. [Outils et canevas proposés](../../../05-OUTILS-ET-CANEVAS/chapitre-07/README.md)
+5. [Procédure méthodologique proposée](../../03-PROCEDURES-METHODOLOGIQUES-INSTAD/chapitre-07/README.md)
+6. [Outils et canevas proposés](../../05-OUTILS-ET-CANEVAS/chapitre-07/README.md)
 
 ## Périmètre
 
