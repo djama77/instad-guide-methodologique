@@ -56,7 +56,9 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 - [Chapitre 8 — Pondération : dossier méthodologique intégré](02-ANALYSE-DES-18-CHAPITRES/chapitre-08-ponderation/README.md)
 - [Chapitre 9 — Analyse statistique : dossier méthodologique intégré](02-ANALYSE-DES-18-CHAPITRES/chapitre-09-analyse-statistique/README.md)
 - [Chapitre 10 — Diffusion : dossier méthodologique intégré](02-ANALYSE-DES-18-CHAPITRES/chapitre-10-diffusion/README.md)
-- [Chapitre 11 — Mesure de l’éducation : dossier méthodologique](02-ANALYSE-DES-18-CHAPITRES/chapitre-11-mesure-education/README.md)
+- [Chapitre 11 — Mesure de l’éducation : dossier méthodologique intégré](02-ANALYSE-DES-18-CHAPITRES/chapitre-11-mesure-education/README.md)
+- [Chapitre 12 — Gouvernance et victimisation criminelle : dossier méthodologique](02-ANALYSE-DES-18-CHAPITRES/chapitre-12-gouvernance-victimisation/README.md)
+- [Chapitre 13 — Mesure du travail : dossier méthodologique](02-ANALYSE-DES-18-CHAPITRES/chapitre-13-mesure-travail/README.md)
 
 ### Procédures et outils
 - [Procédures du chapitre 2](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/procedure.md)
@@ -83,9 +85,9 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 | 8 | Pondération | Dossier intégré dans main (PR n°14) |
 | 9 | Analyse | Dossier intégré dans main (PR n°15) |
 | 10 | Diffusion | Dossier intégré dans main (PR n°17) |
-| 11 | Mesure de l’éducation | Dossier préparé dans la PR dédiée, non fusionné |
-| 12 | Gouvernance et victimisation criminelle | À développer |
-| 13 | Mesure du travail | À développer |
+| 11 | Mesure de l’éducation | Dossier intégré dans main (PR n°18) |
+| 12 | Gouvernance et victimisation criminelle | Dossier intégré dans main (PR de réconciliation) |
+| 13 | Mesure du travail | Dossier intégré dans main (PR de réconciliation) |
 | 14 | Mesure du patrimoine | À développer |
 | 15 | Dimension de genre | À développer |
 | 16 | Personnes déplacées de force | À développer |
