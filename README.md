@@ -53,6 +53,7 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 - [Chapitre 4 — Conception des questionnaires : dossier](02-ANALYSE-DES-18-CHAPITRES/chapitre-04-conception-questionnaire/README.md)
 - [Chapitre 5 — Bases de sondage et échantillonnage : dossier](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/README.md)
 - [Chapitre 6 — Collecte des données : dossier complet](06-COLLECTE-DES-DONNEES/README.md)
+- [Chapitre 7 — Traitement des données : dossier de travail](02-ANALYSE-DES-18-CHAPITRES/chapitre-07-traitement-donnees/README.md)
 
 ### Procédures et outils
 - [Procédures du chapitre 2](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/procedure.md)
@@ -63,6 +64,8 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 - [Modèles du chapitre 5](05-OUTILS-ET-CANEVAS/chapitre-05/README.md)
 - [Procédures du chapitre 6](06-COLLECTE-DES-DONNEES/procedures/PROCEDURES-06.md)
 - [Modèles du chapitre 6](06-COLLECTE-DES-DONNEES/modeles/MODELES-06.md)
+- [Procédure proposée du chapitre 7](03-PROCEDURES-METHODOLOGIQUES-INSTAD/chapitre-07/README.md)
+- [Outils proposés du chapitre 7](05-OUTILS-ET-CANEVAS/chapitre-07/README.md)
 
 ## Plan des 18 chapitres de la source
 
@@ -75,7 +78,7 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 | 4 | Conception des questionnaires, traduction et instrumentation | Dossier présent |
 | 5 | Bases de sondage et échantillonnage | Dossier présent |
 | 6 | Collecte des données | Dossier présent |
-| 7 | Traitement des données | À développer |
+| 7 | Traitement des données | Dossier de travail préparé dans une PR |
 | 8 | Pondération | À développer |
 | 9 | Analyse | À développer |
 | 10 | Diffusion | À développer |
