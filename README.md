@@ -1,92 +1,122 @@
 # Guide méthodologique de référence de l’INSTAD
 
-Référentiel méthodologique institutionnel de l’INSTAD : analyse des 18 chapitres du Manuel des Nations Unies 2026 sur les enquêtes auprès des ménages et des individus, adaptation au contexte djiboutien, procédures, normes de qualité et outils statistiques.
+Référentiel méthodologique de travail consacré à l’analyse du *United Nations Handbook of Surveys on Households and Individuals: Foundations and Emerging Approaches* (version actualisée du 30 avril 2026), à l’examen de sa pertinence pour Djibouti et à la formulation de propositions méthodologiques et opérationnelles.
 
-> **Statut du dépôt :** référentiel en construction. Les contenus publiés dans cette branche sont des projets de travail et ne constituent pas des procédures officiellement approuvées par l’INSTAD.
+> **Statut général : référentiel en construction.** Les documents de ce dépôt sont des travaux méthodologiques. Leur présence dans GitHub ou leur fusion dans `main` ne vaut ni adoption ni validation institutionnelle par l’INSTAD.
 
 ## Objectif
-Construire progressivement un guide de référence commun pour les services de l’INSTAD, en partant du manuel des Nations Unies de 2026, puis en adaptant les recommandations aux réalités du système statistique djiboutien.
 
-## Méthode
-Pour chaque chapitre :
-1. présenter le plan, les concepts et les recommandations de la source ;
-2. expliquer les méthodes, leurs conditions d’application et leurs limites ;
-3. analyser leur pertinence pour Djibouti ;
-4. proposer des procédures, contrôles et outils adaptés ;
-5. identifier les exigences fonctionnelles éventuelles ;
-6. préciser les critères de qualité, les responsabilités et les modalités de validation.
+Construire progressivement un guide de référence documenté pour les services de l’INSTAD, en distinguant les recommandations internationales, leur analyse pour le contexte djiboutien et les propositions d’application opérationnelle.
 
-## Les trois niveaux du référentiel
-- **Référence ONU :** ce que dit la source internationale.
-- **Adaptation INSTAD / Djibouti :** analyse et propositions nationales.
-- **Application opérationnelle et numérique :** procédures, canevas, contrôles et outils à développer.
+## Méthode de travail
 
-Une proposition ne devient une procédure institutionnelle qu’après validation formelle par les autorités compétentes.
+Pour chaque chapitre ou domaine :
+1. identifier précisément la source, sa version et son périmètre ;
+2. présenter les concepts et recommandations sans les déformer ;
+3. expliquer les méthodes, prérequis, arbitrages et limites ;
+4. analyser leur pertinence pour Djibouti ;
+5. formuler, lorsque cela est justifié, des propositions de procédures, contrôles et outils ;
+6. définir les indicateurs et critères de qualité avec leurs formules et limites ;
+7. faire relire les livrables et tracer les observations et décisions.
+
+## Trois niveaux à ne pas confondre
+
+- **Référence internationale :** contenu explicitement documenté dans une publication ou un cadre reconnu.
+- **Analyse et adaptation pour Djibouti :** appréciation de la pertinence et propositions contextualisées.
+- **Proposition opérationnelle INSTAD :** procédures, canevas, contrôles ou fonctionnalités soumis à examen.
+
+Une proposition ne devient une procédure institutionnelle qu’après validation formelle par l’autorité compétente. Une fusion GitHub est une décision de gestion documentaire, pas une décision administrative.
 
 ## Référence principale
+
 [Manuel des Nations Unies 2026 — fiche de référence](01-REFERENCES-INTERNATIONALES/ONU-MANUEL-2026/reference-officielle.md)
 
-Le manuel couvre principalement les enquêtes auprès des ménages et des individus. Des références complémentaires seront nécessaires pour les autres opérations statistiques de l’INSTAD.
+Le manuel porte principalement sur les enquêtes auprès des ménages et des individus. Il ne suffit pas à encadrer automatiquement les recensements, les enquêtes auprès des entreprises, les statistiques agricoles, les prix ou toutes les statistiques administratives. Des sources complémentaires sont nécessaires selon l’opération.
 
-## Contenu disponible
+## Contenu actuellement disponible
 
 ### Gouvernance
-- [Principes du référentiel et circuit de validation](00-GOUVERNANCE/principes-du-referentiel.md)
+- [Principes du référentiel](00-GOUVERNANCE/principes-du-referentiel.md)
+- [Règles de revue et de validation](00-GOUVERNANCE/regles-de-validation.md)
+- [État d’avancement des livrables](00-GOUVERNANCE/etat-avancement.md)
 
-### Analyse des chapitres
+### Références internationales
+- [Manuel ONU 2026 — référence officielle de travail](01-REFERENCES-INTERNATIONALES/ONU-MANUEL-2026/reference-officielle.md)
+
+### Analyses des chapitres
 - [Chapitre 0 — Introduction : analyse détaillée](02-ANALYSE-DES-18-CHAPITRES/chapitre-00-introduction/analyse-detaillee.md)
 - [Chapitre 0 — Exigences fonctionnelles](02-ANALYSE-DES-18-CHAPITRES/chapitre-00-introduction/exigences-fonctionnelles.md)
 - [Chapitre 1 — Paysage des enquêtes : analyse détaillée](02-ANALYSE-DES-18-CHAPITRES/chapitre-01-paysage-des-enquetes/analyse-detaillee.md)
 - [Chapitre 1 — Exigences fonctionnelles](02-ANALYSE-DES-18-CHAPITRES/chapitre-01-paysage-des-enquetes/exigences-fonctionnelles.md)
-- [Chapitre 2 — Évaluation des besoins et lancement : analyse détaillée](02-ANALYSE-DES-18-CHAPITRES/chapitre-02-evaluation-besoins-lancement/analyse-detaillee.md)
-- [Chapitre 2 — Adaptation au contexte djiboutien](02-ANALYSE-DES-18-CHAPITRES/chapitre-02-evaluation-besoins-lancement/adaptation-contexte-djiboutien.md)
-- [Chapitre 2 — Exigences fonctionnelles](02-ANALYSE-DES-18-CHAPITRES/chapitre-02-evaluation-besoins-lancement/exigences-fonctionnelles.md)
-- [Chapitre 2 — Indicateurs de suivi](02-ANALYSE-DES-18-CHAPITRES/chapitre-02-evaluation-besoins-lancement/indicateurs-suivi.md)
-- [Chapitre 2 — Procédure PROC-01](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/procedure.md)
-- [Chapitre 2 — Gouvernance des décisions](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/gouvernance-des-decisions.md)
-- [Chapitre 2 — Modèles et canevas](05-OUTILS-ET-CANEVAS/chapitre-02/README.md)
-- [Chapitre 5 — Dossier : bases de sondage et échantillonnage](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/README.md)
-- [Chapitre 5 — Analyse détaillée](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/analyse-detaillee.md)
-- [Chapitre 5 — Adaptation au contexte djiboutien](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/adaptation-contexte-djiboutien.md)
-- [Chapitre 5 — Exemple complet de plan de sondage](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/exemple-complet-plan-sondage.md)
-- [Chapitre 5 — Exigences fonctionnelles](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/exigences-fonctionnelles.md)
-- [Chapitre 5 — Indicateurs de qualité](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/indicateurs-qualite.md)
-- [Chapitre 5 — Procédures méthodologiques](03-PROCEDURES-METHODOLOGIQUES-INSTAD/chapitre-05/README.md)
-- [Chapitre 5 — Modèles et canevas](05-OUTILS-ET-CANEVAS/chapitre-05/README.md)
+- [Chapitre 2 — Dossier méthodologique](02-ANALYSE-DES-18-CHAPITRES/chapitre-02-evaluation-besoins-lancement/README.md)
+- [Chapitre 3 — Gestion des enquêtes : analyse détaillée](02-ANALYSE-DES-18-CHAPITRES/chapitre-03-gestion-des-enquetes/analyse-detaillee.md)
+- [Chapitre 4 — Conception des questionnaires : dossier](02-ANALYSE-DES-18-CHAPITRES/chapitre-04-conception-questionnaire/README.md)
+- [Chapitre 5 — Bases de sondage et échantillonnage : dossier](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/README.md)
+- [Chapitre 6 — Collecte des données : dossier complet](06-COLLECTE-DES-DONNEES/README.md)
 
-## Plan des 18 chapitres
-| N° | Chapitre |
-|---:|---|
-| 0 | Introduction |
-| 1 | Vue d’ensemble du paysage des enquêtes |
-| 2 | Évaluation des besoins et lancement |
-| 3 | Gestion des enquêtes |
-| 4 | Conception des questionnaires, traduction et instrumentation |
-| 5 | Bases et échantillonnage |
-| 6 | Collecte des données |
-| 7 | Traitement des données |
-| 8 | Pondération |
-| 9 | Analyse |
-| 10 | Diffusion |
-| 11 | Mesure de l’éducation |
-| 12 | Mesure de la gouvernance et de la victimisation criminelle |
-| 13 | Mesure du travail |
-| 14 | Mesure du patrimoine |
-| 15 | Intégration de la dimension de genre |
-| 16 | Enquêtes auprès des personnes déplacées de force |
-| 17 | Enquêtes dans les petits États insulaires en développement |
+### Procédures et outils
+- [Procédures du chapitre 2](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/procedure.md)
+- [Procédures du chapitre 4](03-PROCEDURES-METHODOLOGIQUES-INSTAD/chapitre-04/README.md)
+- [Procédures du chapitre 5](03-PROCEDURES-METHODOLOGIQUES-INSTAD/chapitre-05/README.md)
+- [Modèles du chapitre 2](05-OUTILS-ET-CANEVAS/chapitre-02/README.md)
+- [Modèles du chapitre 4](05-OUTILS-ET-CANEVAS/chapitre-04/README.md)
+- [Modèles du chapitre 5](05-OUTILS-ET-CANEVAS/chapitre-05/README.md)
+- [Procédures du chapitre 6](06-COLLECTE-DES-DONNEES/procedures/PROCEDURES-06.md)
+- [Modèles du chapitre 6](06-COLLECTE-DES-DONNEES/modeles/MODELES-06.md)
 
-## Organisation du dépôt
-- `00-GOUVERNANCE/` : principes, validation et versions.
-- `01-REFERENCES-INTERNATIONALES/` : sources officielles.
-- `02-ANALYSE-DES-18-CHAPITRES/` : analyses et exigences par chapitre.
-- `03-ADAPTATION-AU-CONTEXTE-DJIBOUTIEN/` : synthèses et adaptations transversales.
-- `04-PROCEDURES-METHODOLOGIQUES-INSTAD/` : procédures proposées puis validées.
+## Plan des 18 chapitres de la source
+
+| N° | Chapitre | État documentaire dans ce dépôt |
+|---:|---|---|
+| 0 | Introduction | Contenus présents |
+| 1 | Vue d’ensemble du paysage des enquêtes | Contenus présents |
+| 2 | Évaluation des besoins et lancement | Dossier présent |
+| 3 | Gestion des enquêtes | Analyse et exigences présentes |
+| 4 | Conception des questionnaires, traduction et instrumentation | Dossier présent |
+| 5 | Bases de sondage et échantillonnage | Dossier présent |
+| 6 | Collecte des données | Dossier présent |
+| 7 | Traitement des données | À développer |
+| 8 | Pondération | À développer |
+| 9 | Analyse | À développer |
+| 10 | Diffusion | À développer |
+| 11 | Mesure de l’éducation | À développer |
+| 12 | Gouvernance et victimisation criminelle | À développer |
+| 13 | Mesure du travail | À développer |
+| 14 | Mesure du patrimoine | À développer |
+| 15 | Dimension de genre | À développer |
+| 16 | Personnes déplacées de force | À développer |
+| 17 | Petits États insulaires en développement | À développer |
+
+**Important :** « Contenus présents » signifie que des fichiers existent ; cela ne signifie pas que le chapitre est complet, relu, validé ou prêt à être appliqué. Consulter le [registre d’avancement](00-GOUVERNANCE/etat-avancement.md) pour le détail des livrables connus.
+
+## Organisation réelle du dépôt
+
+L’arborescence actuelle est organisée comme suit. Les numéros des dossiers sont conservés pour éviter des déplacements massifs et des ruptures de liens.
+
+- `00-GOUVERNANCE/` : principes, règles de revue et suivi des livrables.
+- `01-REFERENCES-INTERNATIONALES/` : publications et références internationales.
+- `02-ANALYSE-DES-18-CHAPITRES/` : analyses, adaptations, exigences et indicateurs classés par chapitre.
+- `03-PROCEDURES-METHODOLOGIQUES-INSTAD/` : procédures proposées, classées par chapitre ou domaine.
 - `05-OUTILS-ET-CANEVAS/` : modèles, formulaires et listes de contrôle.
-- `06-VALIDATION-INSTITUTIONNELLE/` : décisions et preuves de validation.
+- `06-COLLECTE-DES-DONNEES/` : dossier autonome du chapitre 6, incluant analyse, adaptation, exigences, indicateurs, procédures et modèles.
 
-## Gouvernance Git
-La branche `main` est la branche de référence. Les contributions sont préparées sur des branches dédiées et examinées en Pull Request. Aucune fusion n’est effectuée sans validation explicite. Le dépôt GitHub assure la traçabilité documentaire, mais ne remplace pas le circuit de validation institutionnel.
+Les dossiers `04-...` et `06-VALIDATION-INSTITUTIONNELLE/` annoncés dans d’anciennes versions de la structure ne sont pas présents dans l’arborescence actuelle. Ils ne sont donc plus présentés comme des dossiers existants. Les preuves de validation institutionnelle ne doivent être ajoutées que lorsqu’elles existent et peuvent être publiées.
+
+## Gouvernance Git et contributions
+
+- `main` est la branche de référence.
+- Toute modification substantielle est préparée sur une branche dédiée et proposée par Pull Request.
+- Les changements doivent être relus avant fusion ; aucune fusion automatique ne doit être considérée comme une validation institutionnelle.
+- Les références, les liens internes, les formules et les définitions doivent être vérifiés.
+- Les propositions doivent signaler les hypothèses, les limites et les points nécessitant une décision institutionnelle.
+- Les règles de contribution sont décrites dans [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Un contrôle automatisé des liens Markdown est configuré pour les Pull Requests et les mises à jour de `main`. Il complète la revue humaine et ne certifie pas l’exactitude scientifique ou juridique des contenus.
+
+## Licence et documents tiers
+
+La licence du dépôt ne confère pas automatiquement des droits de redistribution sur les documents tiers qui y sont déposés. Les conditions propres à chaque publication, notamment le PDF du manuel ONU, doivent être vérifiées séparément avant toute redistribution ou republication.
 
 ## Langue et public
-Langue principale : français. Public : directions et services de l’INSTAD, statisticiens, méthodologues, responsables d’enquêtes, équipes de collecte, de traitement, d’analyse et de diffusion.
+
+Langue principale : français. Public visé : directions et services de l’INSTAD, statisticiens, méthodologues, responsables d’enquêtes, équipes de collecte, de traitement, d’analyse et de diffusion.
