@@ -28,7 +28,7 @@ Une proposition ne devient une procédure institutionnelle qu’après validatio
 
 Le manuel couvre principalement les enquêtes auprès des ménages et des individus. Des références complémentaires seront nécessaires pour les autres opérations statistiques de l’INSTAD.
 
-## Contenu disponible dans cette première livraison
+## Contenu disponible
 
 ### Gouvernance
 - [Principes du référentiel et circuit de validation](00-GOUVERNANCE/principes-du-referentiel.md)
@@ -45,6 +45,10 @@ Le manuel couvre principalement les enquêtes auprès des ménages et des indivi
 - [Chapitre 2 — Procédure PROC-01](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/procedure.md)
 - [Chapitre 2 — Gouvernance des décisions](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/gouvernance-des-decisions.md)
 - [Chapitre 2 — Modèles et canevas](05-OUTILS-ET-CANEVAS/chapitre-02/README.md)
+- [Chapitre 5 — Dossier : bases de sondage et échantillonnage](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/README.md)
+- [Chapitre 5 — Analyse détaillée](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/analyse-detaillee.md)
+- [Chapitre 5 — Adaptation au contexte djiboutien](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/adaptation-contexte-djiboutien.md)
+- [Chapitre 5 — Exemple complet de plan de sondage](02-ANALYSE-DES-18-CHAPITRES/chapitre-05-bases-sondage-echantillonnage/exemple-complet-plan-sondage.md)
 
 ## Plan des 18 chapitres
 | N° | Chapitre |
