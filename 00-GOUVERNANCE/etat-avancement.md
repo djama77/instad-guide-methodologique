@@ -1,6 +1,6 @@
 # Registre d’avancement des livrables
 
-**État de référence :** branche `main` ; les chapitres 8, 9 et 10 sont intégrés (PR n°14, n°15 et n°17). Le chapitre 7 et les références internationales restent en PR ouvertes.  
+**État de référence :** branche `main` ; les chapitres 8, 9, 10 et 11 sont intégrés (PR n°14, n°15, n°17 et n°18). Les chapitres 12 et 13 sont en cours de réconciliation sur une branche dédiée.  
 **Statut du registre :** outil de suivi documentaire, non décision institutionnelle.
 
 ## Légende
@@ -25,8 +25,10 @@
 | 8 — Pondération | Intégré dans main (PR n°14) | Analyse, adaptation, exigences, indicateurs, PROC-08 et 10 canevas | Revue méthodologique et validation institutionnelle éventuelle |
 | 9 — Analyse statistique | Intégré dans main (PR n°15) | Analyse, adaptation, 26 exigences, 18 indicateurs, PROC-09 et 10 canevas | Revue méthodologique et validation institutionnelle éventuelle |
 | 10 — Diffusion | Intégré dans main (PR n°17) | Analyse, adaptation, 32 exigences, 22 indicateurs, PROC-10 et 12 canevas | Revue méthodologique, confidentialité et validation institutionnelle éventuelle |
-| 11 — Mesure de l’éducation | Dossier préparé dans la PR dédiée | Analyse, adaptation, 24 exigences, 18 indicateurs, PROC-11 et 12 canevas | Revue méthodologique, concertation sectorielle et validation institutionnelle éventuelle |
-| 12 à 17 | À développer | Dossiers dédiés non encore réalisés dans cette séquence | Construire chaque dossier à partir de la source et de références complémentaires |
+| 11 — Mesure de l’éducation | Intégré dans main (PR n°18) | Analyse, adaptation, 24 exigences, 18 indicateurs, PROC-11 et 12 canevas | Revue méthodologique, concertation sectorielle et validation institutionnelle éventuelle |
+| 12 — Gouvernance et victimisation | Dossier préparé sur branche de réconciliation | Analyse, adaptation, 28 exigences, 20 indicateurs, PROC-12 et 12 canevas | Contrôle des liens, revue méthodologique et intégration dans main |
+| 13 — Mesure du travail | Dossier préparé sur branche de réconciliation | Analyse, adaptation, 30 exigences, 22 indicateurs, PROC-13 et 12 canevas | Contrôle des liens, revue méthodologique et intégration dans main |
+| 14 à 17 | À développer | Dossiers dédiés non encore réalisés dans cette séquence | Construire chaque dossier à partir de la source et de références complémentaires |
 
 ## Contrôles transversaux à effectuer
 
