@@ -25,7 +25,8 @@
 | 8 — Pondération | Intégré dans main (PR n°14) | Analyse, adaptation, exigences, indicateurs, PROC-08 et 10 canevas | Revue méthodologique et validation institutionnelle éventuelle |
 | 9 — Analyse statistique | Intégré dans main (PR n°15) | Analyse, adaptation, 26 exigences, 18 indicateurs, PROC-09 et 10 canevas | Revue méthodologique et validation institutionnelle éventuelle |
 | 10 — Diffusion | Intégré dans main (PR n°17) | Analyse, adaptation, 32 exigences, 22 indicateurs, PROC-10 et 12 canevas | Revue méthodologique, confidentialité et validation institutionnelle éventuelle |
-| 11 à 17 | À développer | Dossiers dédiés non encore réalisés dans cette séquence | Construire chaque dossier à partir de la source et de références complémentaires |
+| 11 — Mesure de l’éducation | Dossier préparé dans la PR dédiée | Analyse, adaptation, 24 exigences, 18 indicateurs, PROC-11 et 12 canevas | Revue méthodologique, concertation sectorielle et validation institutionnelle éventuelle |
+| 12 à 17 | À développer | Dossiers dédiés non encore réalisés dans cette séquence | Construire chaque dossier à partir de la source et de références complémentaires |
 
 ## Contrôles transversaux à effectuer
 
