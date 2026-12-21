@@ -5,7 +5,8 @@ import re
 import sys
 from urllib.parse import unquote, urlsplit
 
-ROOT = Path(__file__).resolve().parents[1]
+# GitHub Actions starts the step in the checked-out repository root.
+ROOT = Path.cwd().resolve()
 LINK = re.compile(r'!?\[[^\]]*\]\((<[^>]+>|[^)]+)\)')
 errors = []
 checked = 0
