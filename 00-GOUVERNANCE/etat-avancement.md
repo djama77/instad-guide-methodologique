@@ -1,6 +1,6 @@
 # Registre d’avancement des livrables
 
-**État de référence :** branche `main`, après intégration du dossier du chapitre 6.  
+**État de référence :** branche de travail du chapitre 7, fondée sur le `main` courant.  
 **Statut du registre :** outil de suivi documentaire, non décision institutionnelle.
 
 ## Légende
@@ -21,7 +21,8 @@
 | 4 — Conception des questionnaires | Dossier présent | Analyse, adaptation, exigences, indicateurs, GSBPM, procédures et modèles | Revue transversale et contrôle des références |
 | 5 — Bases de sondage et échantillonnage | Dossier présent | Analyse, adaptation, exemple de plan, exigences, indicateurs, GSBPM, procédures et modèles | Vérifier les méthodes, formules, exemples et conditions d’application |
 | 6 — Collecte des données | Dossier présent | Analyse, adaptation, exigences, indicateurs, GSBPM, références, 9 procédures et 15 modèles | Relecture technique, harmonisation et contrôle des renvois |
-| 7 à 17 | À développer | Aucun dossier de chapitre dédié repéré dans l’arborescence auditée | Construire chaque dossier à partir de la source et de références complémentaires |
+| 7 — Traitement des données | Dossier de travail préparé dans une PR | Analyse détaillée, adaptation djiboutienne, exigences fonctionnelles, indicateurs, procédure et canevas | Revue technique, contrôle des liens et validation des seuils selon les enquêtes |
+| 8 à 17 | À développer | Aucun dossier de chapitre dédié repéré dans l’arborescence de référence | Construire chaque dossier à partir de la source et de références complémentaires |
 
 ## Contrôles transversaux à effectuer
 
