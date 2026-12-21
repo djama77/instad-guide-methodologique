@@ -4,6 +4,7 @@ Ce dossier complète les modèles opérationnels par une adaptation au contexte 
 
 | Fichier | Contenu |
 |---|---|
+| analyse-detaillee.md | Analyse approfondie des sections 4.1 à 4.10 du Manuel ONU 2026 |
 | adaptation-contexte-djiboutien.md | Principes d'adaptation institutionnelle et opérationnelle |
 | exigences-fonctionnelles.md | Exigences vérifiables pour la gestion des questionnaires |
 | indicateurs-qualite.md | Indicateurs, définitions, calculs et limites |
