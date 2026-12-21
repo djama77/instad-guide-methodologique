@@ -23,6 +23,11 @@ Pour chaque chapitre :
 
 Une proposition ne devient une procédure institutionnelle qu’après validation formelle par les autorités compétentes.
 
+## Bibliothèque documentaire internationale
+
+- [Index de la bibliothèque des références internationales](01-REFERENCES-INTERNATIONALES/README.md)
+- [Catalogue général des références méthodologiques](01-REFERENCES-INTERNATIONALES/catalogue-general-des-references.md)
+
 ## Référence principale
 [Manuel des Nations Unies 2026 — fiche de référence](01-REFERENCES-INTERNATIONALES/ONU-MANUEL-2026/reference-officielle.md)
 
