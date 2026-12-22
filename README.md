@@ -59,7 +59,8 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 - [Chapitre 11 — Mesure de l’éducation : dossier méthodologique intégré](02-ANALYSE-DES-18-CHAPITRES/chapitre-11-mesure-education/README.md)
 - [Chapitre 12 — Gouvernance et victimisation criminelle : dossier méthodologique](02-ANALYSE-DES-18-CHAPITRES/chapitre-12-gouvernance-victimisation/README.md)
 - [Chapitre 13 — Mesure du travail : dossier méthodologique](02-ANALYSE-DES-18-CHAPITRES/chapitre-13-mesure-travail/README.md)
-- [Chapitre 14 — Mesure du patrimoine : dossier méthodologique](02-ANALYSE-DES-18-CHAPITRES/chapitre-14-mesure-patrimoine/README.md)
+- [Chapitre 14 — Mesure du patrimoine : dossier méthodologique intégré](02-ANALYSE-DES-18-CHAPITRES/chapitre-14-mesure-patrimoine/README.md)
+- [Chapitre 15 — Intégrer une perspective de genre : dossier méthodologique](02-ANALYSE-DES-18-CHAPITRES/chapitre-15-perspective-genre/README.md)
 
 ### Procédures et outils
 - [Procédures du chapitre 2](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/procedure.md)
@@ -89,8 +90,8 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 | 11 | Mesure de l’éducation | Dossier intégré dans main (PR n°18) |
 | 12 | Gouvernance et victimisation criminelle | Dossier intégré dans main (PR de réconciliation) |
 | 13 | Mesure du travail | Dossier intégré dans main (PR de réconciliation) |
-| 14 | Mesure du patrimoine | Dossier préparé dans la PR du chapitre 14, non fusionné |
-| 15 | Dimension de genre | À développer |
+| 14 | Mesure du patrimoine | Dossier intégré dans main (PR n°22) |
+| 15 | Intégrer une perspective de genre | Dossier préparé dans la PR du chapitre 15 |
 | 16 | Personnes déplacées de force | À développer |
 | 17 | Petits États insulaires en développement | À développer |
 
