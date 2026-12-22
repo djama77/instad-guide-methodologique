@@ -1,6 +1,6 @@
 # Registre d’avancement des livrables
 
-**État de référence :** branche `main` au commit `d999c783c0c6ecd9308ac62a5f4de8a0aa7208ff` ; les chapitres 8 à 13 sont intégrés selon l’état communiqué dans le dépôt. Le chapitre 14 est préparé sur une branche dédiée et proposé en Pull Request.  
+**État de référence :** branche `main` au commit `8bc409afb1e47c25a5d2769f8d31375064fd3ef0` ; les chapitres 8 à 14 sont intégrés dans `main`. Le chapitre 15 est préparé sur une branche dédiée et proposé en Pull Request.  
 **Statut du registre :** outil de suivi documentaire, non décision institutionnelle.
 
 ## Légende
@@ -28,8 +28,9 @@
 | 11 — Mesure de l’éducation | Intégré dans main (PR n°18) | Analyse, adaptation, 24 exigences, 18 indicateurs, PROC-11 et 12 canevas | Revue méthodologique, concertation sectorielle et validation institutionnelle éventuelle |
 | 12 — Gouvernance et victimisation | Intégré dans main | Analyse, adaptation, 28 exigences, 20 indicateurs, PROC-12 et 12 canevas | Revue méthodologique et validation institutionnelle éventuelle |
 | 13 — Mesure du travail | Intégré dans main | Analyse, adaptation, 30 exigences, 22 indicateurs, PROC-13 et 12 canevas | Revue méthodologique et validation institutionnelle éventuelle |
-| 14 — Mesure du patrimoine | PR en préparation | Analyse, adaptation, 32 exigences, 26 indicateurs, PROC-14 et 12 canevas | Revue, contrôle des liens et décision d’intégration |
-| 15 à 17 | À développer | Dossiers dédiés non encore réalisés dans cette séquence | Construire chaque dossier à partir de la source et de références complémentaires |
+| 14 — Mesure du patrimoine | Intégré dans main (PR n°22) | Analyse, adaptation, 32 exigences, 26 indicateurs, PROC-14 et 12 canevas | Revue méthodologique et validation institutionnelle éventuelle |
+| 15 — Perspective de genre | PR en préparation | Analyse, adaptation, 32 exigences, 28 indicateurs, PROC-15 et 12 canevas | Revue, contrôle des liens et décision d’intégration |
+| 16 à 17 | À développer | Dossiers dédiés non encore réalisés dans cette séquence | Construire chaque dossier à partir de la source et de références complémentaires |
 
 ## Contrôles transversaux à effectuer
 
