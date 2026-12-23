@@ -12,4 +12,5 @@ plugins:
 nav:
   - Accueil: index.md
   - Chapitres du guide: chapitres/index.md
+  - Procédures et canevas: ressources/index.md
   - Gouvernance de la publication: gouvernance-publication.md
