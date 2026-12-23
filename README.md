@@ -44,8 +44,13 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 - [Manuel ONU 2026 — référence officielle de travail](01-REFERENCES-INTERNATIONALES/ONU-MANUEL-2026/reference-officielle.md)
 
 ### Analyses des chapitres
-- [Chapitre 0 — Introduction : analyse détaillée](02-ANALYSE-DES-18-CHAPITRES/chapitre-00-introduction/analyse-detaillee.md)
+- [Chapitre 0 — Introduction : dossier méthodologique complet](02-ANALYSE-DES-18-CHAPITRES/chapitre-00-introduction/README.md)
+- [Chapitre 0 — Analyse détaillée](02-ANALYSE-DES-18-CHAPITRES/chapitre-00-introduction/analyse-detaillee.md)
+- [Chapitre 0 — Adaptation au contexte djiboutien](02-ANALYSE-DES-18-CHAPITRES/chapitre-00-introduction/adaptation-contexte-djiboutien.md)
 - [Chapitre 0 — Exigences fonctionnelles](02-ANALYSE-DES-18-CHAPITRES/chapitre-00-introduction/exigences-fonctionnelles.md)
+- [Chapitre 0 — Indicateurs de suivi](02-ANALYSE-DES-18-CHAPITRES/chapitre-00-introduction/indicateurs-qualite.md)
+- [Chapitre 0 — Correspondance GSBPM](02-ANALYSE-DES-18-CHAPITRES/chapitre-00-introduction/correspondance-gsbpm.md)
+- [Chapitre 0 — Références](02-ANALYSE-DES-18-CHAPITRES/chapitre-00-introduction/references.md)
 - [Chapitre 1 — Paysage des enquêtes : analyse détaillée](02-ANALYSE-DES-18-CHAPITRES/chapitre-01-paysage-des-enquetes/analyse-detaillee.md)
 - [Chapitre 1 — Exigences fonctionnelles](02-ANALYSE-DES-18-CHAPITRES/chapitre-01-paysage-des-enquetes/exigences-fonctionnelles.md)
 - [Chapitre 2 — Dossier méthodologique](02-ANALYSE-DES-18-CHAPITRES/chapitre-02-evaluation-besoins-lancement/README.md)

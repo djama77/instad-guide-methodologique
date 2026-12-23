@@ -14,7 +14,7 @@
 
 | Chapitre | État constaté | Éléments repérés | Travaux à prévoir |
 |---:|---|---|---|
-| 0 — Introduction | Partiel | Analyse détaillée, exigences fonctionnelles | Vérifier adaptation, indicateurs, références et cohérence des livrables |
+| 0 — Introduction | Dossier complété dans la PR en cours | Analyse détaillée, adaptation Djibouti, 20 exigences, 20 indicateurs de suivi, correspondance GSBPM et références | Revue transversale et validation institutionnelle éventuelle |
 | 1 — Paysage des enquêtes | Partiel | Analyse détaillée, exigences fonctionnelles | Compléter et vérifier les livrables manquants |
 | 2 — Besoins et lancement | Dossier présent | Analyse, adaptation, exigences, indicateurs, GSBPM, références, procédure et modèles | Relecture de cohérence et validation des références |
 | 3 — Gestion des enquêtes | Partiel | Analyse, exigences, modèles opérationnels | Examiner les procédures, indicateurs, adaptation et références manquants |
