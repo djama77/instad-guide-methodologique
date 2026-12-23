@@ -33,6 +33,11 @@ Une proposition ne devient une procédure institutionnelle qu’après validatio
 
 Le manuel porte principalement sur les enquêtes auprès des ménages et des individus. Il ne suffit pas à encadrer automatiquement les recensements, les enquêtes auprès des entreprises, les statistiques agricoles, les prix ou toutes les statistiques administratives. Des sources complémentaires sont nécessaires selon l’opération.
 
+## Bibliothèque documentaire internationale
+
+- [Index de la bibliothèque des références internationales](01-REFERENCES-INTERNATIONALES/README.md)
+- [Catalogue général des références méthodologiques](01-REFERENCES-INTERNATIONALES/catalogue-general-des-references.md)
+
 ## Contenu actuellement disponible
 
 ### Gouvernance
@@ -42,6 +47,8 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 
 ### Références internationales
 - [Manuel ONU 2026 — référence officielle de travail](01-REFERENCES-INTERNATIONALES/ONU-MANUEL-2026/reference-officielle.md)
+- [Bibliothèque des références](01-REFERENCES-INTERNATIONALES/README.md)
+- [Catalogue général](01-REFERENCES-INTERNATIONALES/catalogue-general-des-references.md)
 
 ### Analyses des chapitres
 - [Chapitre 0 — Introduction : dossier méthodologique complet](02-ANALYSE-DES-18-CHAPITRES/chapitre-00-introduction/README.md)
