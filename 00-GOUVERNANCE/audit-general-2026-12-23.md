@@ -165,3 +165,105 @@ La revue ci-dessous confronte l'architecture et les contenus déposés au plan o
 4. Organiser une revue croisée des indicateurs et procédures des chapitres 2 à 6 afin d'éviter les seuils génériques et les responsabilités non fondées.
 5. Conserver toutes les propositions comme projets de travail jusqu'à validation formelle.
 
+
+
+## 10. Revue approfondie — chapitres 8 à 17
+
+La revue examine les analyses détaillées des dix chapitres, leur architecture, les principaux points de vigilance et les implications pour une adaptation djiboutienne. Elle ne remplace pas la vérification ligne par ligne de chaque formule, indicateur ou référence bibliographique.
+
+### Chapitre 8 — Pondération
+**Appréciation : bon socle méthodologique.**
+- Le dossier couvre le poids de base, l'éligibilité inconnue, la non-réponse totale, le calage, les poids extrêmes, les diagnostics, les panels et les échantillons combinés.
+- Point de vigilance : la section sur les échantillons non probabilistes doit éviter de laisser croire que la pondération ou le calage suffisent à rendre une sélection non probabiliste représentative. Toute estimation exige des hypothèses explicites et une validation spécifique.
+- Correction recommandée : ajouter une fiche de décision qui distingue poids de base, ajustements de non-réponse, calage, troncature éventuelle et estimation de variance ; documenter les effets de chaque étape sur les estimations et les erreurs-types.
+
+### Chapitre 9 — Analyse statistique
+**Appréciation : couverture technique étendue.**
+- Le dossier aborde plan d'analyse, estimation pondérée, variance, domaines, descriptif, pauvreté/inégalités, associations, modèles et visualisation.
+- Point de vigilance : les résultats doivent toujours préciser population, unité d'analyse, dénominateur, poids, plan de sondage, estimateur et incertitude. Les comparaisons de modèles pondérés ne dispensent pas de tenir compte de la stratification et des grappes.
+- Correction recommandée : joindre des exemples reproductibles (R et/ou Stata) avec données synthétiques, sorties de variance, intervalles de confiance et contrôle de cohérence entre estimateurs.
+
+### Chapitre 10 — Diffusion
+**Appréciation : principes de diffusion bien couverts.**
+- Les produits, la communication, l'engagement des utilisateurs, les microdonnées et le suivi d'utilisation sont pris en compte.
+- Point de vigilance : les tableaux dynamiques, cartes, microdonnées et croisements personnalisés peuvent permettre une ré-identification, même sans identifiant direct.
+- Correction recommandée : intégrer une grille de contrôle de divulgation statistique avant toute publication, y compris les risques d'attaque par différenciation, recoupement et répétition de requêtes ; définir les responsabilités d'autorisation de publication.
+
+### Chapitre 11 — Mesure de l'éducation
+**Appréciation : bonne couverture des mesures fondamentales et avancées.**
+- Le dossier traite fréquentation, niveau atteint, diplômes, types d'établissements, petite enfance, formation non formelle, compétences, dépenses et intégration aux données administratives.
+- Point de vigilance : ne pas assimiler fréquentation, achèvement, acquisition de compétences et qualité des apprentissages. Les compétences nécessitent des instruments adaptés et validés ; les classifications nationales doivent être documentées et reliées à la CITE/ISCED sans remplacement mécanique.
+- Correction recommandée : créer une table de correspondance entre concepts, questions, périodes de référence, classifications nationales et indicateurs internationaux ; documenter les limites des déclarations par procuration.
+
+### Chapitre 12 — Gouvernance et victimisation criminelle
+**Appréciation : précautions éthiques et méthodologiques bien visibles.**
+- Le dossier distingue sources administratives et enquêtes, données objectives et subjectives, et couvre conception, échantillonnage, collecte et diffusion.
+- Point de vigilance : les questions de corruption, justice, confiance et victimisation ne sont pas interchangeables ; un module général ne remplace pas une enquête spécialisée sur les violences. Les protocoles de sécurité, confidentialité et gestion de détresse doivent être spécifiques au sujet.
+- Correction recommandée : établir une matrice « thème / standard / mode / conditions de confidentialité / formation / règle d'interruption / décision de diffusion » ; ne pas lancer de module sensible sans autorisation et protocole opérationnel vérifié.
+
+### Chapitre 13 — Mesure du travail
+**Appréciation : bon alignement conceptuel avec les normes internationales.**
+- Le dossier couvre les résolutions ICLS, l'emploi, la main-d'œuvre, la sous-utilisation, les formes de travail, la saisonnalité, la rotation et l'usage complémentaire des sources administratives.
+- Point de vigilance : les ruptures de séries résultant de changements de normes doivent être expliquées et quantifiées lorsque possible. Les données administratives ne doivent pas être assimilées automatiquement à la mesure de l'emploi au sens statistique.
+- Correction recommandée : documenter la version des normes ICLS appliquées à chaque enquête, les concepts et filtres, les changements de questionnaire, les séries rétropolées et les limites de comparabilité.
+
+### Chapitre 14 — Mesure du patrimoine
+**Appréciation : traitement conceptuel prudent.**
+- Le patrimoine net, les catégories d'actifs, les stratégies de valorisation, les valeurs extrêmes, les imputations et la sensibilité sont couverts.
+- Point de vigilance : distinguer clairement patrimoine brut et patrimoine net, propriété juridique et contrôle économique, valeur déclarée et valeur estimée. Les biens atypiques et les actifs difficiles à valoriser nécessitent des règles documentées.
+- Correction recommandée : adopter une nomenclature des actifs et passifs, une date de référence, des règles de valorisation et des analyses de sensibilité ; ne pas assimiler un indice d'actifs à une mesure monétaire du patrimoine net.
+
+### Chapitre 15 — Perspective de genre
+**Appréciation : approche transversale correctement posée.**
+- Le dossier couvre le cycle complet, de la planification à la diffusion, et rappelle les enjeux de sécurité, de confidentialité, de pondération et de biais de mesure.
+- Point de vigilance : une ventilation par sexe n'est pas à elle seule une analyse de genre. Les concepts et variables doivent être définis selon le cadre statistique et juridique national, sans présumer de catégories non mesurées.
+- Correction recommandée : introduire une liste de contrôle transversale applicable à chaque enquête et chaque phase, y compris les biais de proxy, la propriété des actifs, le travail non rémunéré, la prise de décision et la sécurité des répondants.
+
+### Chapitre 16 — Enquêtes auprès des personnes déplacées de force
+**Appréciation : bonnes précautions de définition et d'échantillonnage.**
+- Le dossier distingue réfugiés, personnes déplacées internes, ménages mixtes et lieux de résidence ; il traite les populations hors sites et la pondération.
+- Point de vigilance : le statut de déplacement ne doit pas être déduit du lieu de résidence, du statut du chef de ménage ou d'une question migratoire unique. Les enquêtes statistiques doivent rester distinctes des opérations d'enregistrement, d'assistance et de protection.
+- Correction recommandée : définir précisément la population cible et la période, documenter les cadres de sondage multiples, protéger les identifiants et ne procéder à aucun partage de données individuelles sans base juridique et garanties appropriées.
+
+### Chapitre 17 — Enquêtes dans les petits États insulaires en développement (SIDS)
+**Appréciation : adaptation contextuelle prudente à maintenir.**
+- Le dossier couvre continuité, saisonnalité, coopération, logistique, connectivité, climat, couverture et diffusion.
+- Point de vigilance majeur : Djibouti n'est pas un petit État insulaire en développement. Les recommandations propres aux SIDS ne doivent donc pas être présentées comme des caractéristiques nationales djiboutiennes.
+- Correction recommandée : limiter le transfert aux pratiques réellement pertinentes pour les zones éloignées, la logistique, la continuité des opérations et la résilience ; expliciter les limites de transposition et ne pas importer les hypothèses insulaires.
+
+## 11. Constats transversaux sur les chapitres 8 à 17
+
+1. **Traçabilité des estimations :** chaque indicateur publié doit être rattaché à une population, une unité, un dénominateur, une période, une méthode d'estimation, un poids et une mesure d'incertitude.
+2. **Confidentialité :** la protection doit couvrir la collecte, le traitement, les tableaux, les cartes, les microdonnées et les outils interactifs.
+3. **Sources administratives :** elles complètent les enquêtes, mais leurs définitions, couvertures, incitations et unités statistiques doivent être comparées avant intégration.
+4. **Comparabilité temporelle :** les changements de normes, de concepts, de questionnaire et de méthode doivent être documentés ; les ruptures ne doivent pas être masquées.
+5. **Adaptation nationale :** chaque proposition doit être étiquetée comme référence ONU, adaptation proposée pour Djibouti ou procédure soumise à validation.
+6. **Références :** les versions des normes (ICLS, ISCED/CITE, classifications et guides) doivent être citées avec titre, année, organisme, lien et date de consultation.
+
+## 12. Synthèse de la revue des chapitres 0 à 17
+
+La revue documentaire fait ressortir trois groupes :
+- **Dossiers à compléter ou harmoniser en priorité :** chapitres 1 et 3, puis chapitre 7 après intégration et revue de sa PR.
+- **Dossiers techniquement riches nécessitant des tests ou contrôles ciblés :** chapitres 5, 8, 9, 10, 12, 13 et 14.
+- **Dossiers thématiques à encadrer par des protocoles spécifiques :** chapitres 11, 15, 16 et 17.
+
+Cette classification porte sur la maturité documentaire et les risques à vérifier ; elle ne constitue pas une note de qualité scientifique certifiée.
+
+## 13. Priorités finales proposées
+
+| Priorité | Action transversale | Livrable |
+|---|---|---|
+| P1 | Matrice de traçabilité des indicateurs | Dictionnaire harmonisé des indicateurs |
+| P1 | Contrôle de confidentialité | Grille de validation des produits statistiques |
+| P1 | Vérification des poids et variances | Jeux de tests reproductibles |
+| P1 | Protocoles thématiques sensibles | Fiches sécurité et confidentialité |
+| P2 | Harmonisation des classifications | Tables de correspondance |
+| P2 | Documentation des ruptures de séries | Notes de comparabilité |
+| P2 | Distinction ONU / adaptation / procédure INSTAD | Étiquetage uniforme des recommandations |
+| P2 | Vérification bibliographique | Registre de références vérifiées |
+
+## 14. Conclusion de l'audit documentaire
+
+Le référentiel présente une couverture large des sujets du manuel ONU 2026 et plusieurs précautions méthodologiques importantes. Les principales fragilités restantes concernent moins l'absence de thèmes que la démonstration de la qualité : tests reproductibles, traçabilité des indicateurs, contrôles de confidentialité, vérification des normes et harmonisation des livrables.
+
+La phase suivante doit donc être une **validation technique par tests**, et non une simple réécriture rédactionnelle. Les recommandations du présent audit restent des propositions de travail ; leur adoption relève de l'INSTAD.
