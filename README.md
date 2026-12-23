@@ -36,6 +36,7 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 ## Contenu actuellement disponible
 
 ### Gouvernance
+- [Audit général de cohérence documentaire — 23 décembre 2026](00-GOUVERNANCE/audit-general-2026-12-23.md)
 - [Principes du référentiel](00-GOUVERNANCE/principes-du-referentiel.md)
 - [Règles de revue et de validation](00-GOUVERNANCE/regles-de-validation.md)
 - [État d’avancement des livrables](00-GOUVERNANCE/etat-avancement.md)
@@ -90,7 +91,7 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 | 4 | Conception des questionnaires, traduction et instrumentation | Dossier présent |
 | 5 | Bases de sondage et échantillonnage | Dossier présent |
 | 6 | Collecte des données | Dossier présent |
-| 7 | Traitement des données | Dossier préparé dans la PR n°13, non fusionnée |
+| 7 | Traitement des données | Dossier préparé dans la PR n°13, ouverte et non fusionnée |
 | 8 | Pondération | Dossier intégré dans main (PR n°14) |
 | 9 | Analyse | Dossier intégré dans main (PR n°15) |
 | 10 | Diffusion | Dossier intégré dans main (PR n°17) |
@@ -98,8 +99,8 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 | 12 | Gouvernance et victimisation criminelle | Dossier intégré dans main (PR de réconciliation) |
 | 13 | Mesure du travail | Dossier intégré dans main (PR de réconciliation) |
 | 14 | Mesure du patrimoine | Dossier intégré dans main (PR n°22) |
-| 15 | Intégrer une perspective de genre | Dossier préparé dans la PR du chapitre 15 |
-| 16 | Personnes déplacées de force | À développer |
+| 15 | Intégrer une perspective de genre | Dossier intégré dans main (PR n°23) |
+| 16 | Personnes déplacées de force | Dossier intégré dans main (PR n°24) |
 | 17 | Petits États insulaires en développement | À développer |
 
 **Important :** « Contenus présents » signifie que des fichiers existent ; cela ne signifie pas que le chapitre est complet, relu, validé ou prêt à être appliqué. Consulter le [registre d’avancement](00-GOUVERNANCE/etat-avancement.md) pour le détail des livrables connus.
