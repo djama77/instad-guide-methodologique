@@ -3,7 +3,7 @@ options(stringsAsFactors = FALSE)
 d <- read.csv("cadre_synthetique.csv")
 stopifnot(nrow(d) == 160L, !anyDuplicated(d$id))
 stopifnot(length(unique(d$strate)) == 4L)
-stopifnot(all(table(d$strate, d$psu) == 5L))
+stopifnot(all(table(interaction(d$strate, d$psu, drop=TRUE)) == 5L))
 
 # T01 — SRS simple sans remise : pi et poids théoriques.
 N <- nrow(d); n <- 30L
@@ -95,7 +95,7 @@ samp$pi <- (2/8)*(3/5)
 samp$w <- 1/samp$pi
 stopifnot(nrow(samp)==24L, all(abs(samp$w-20/3)<1e-10))
 if (!requireNamespace("survey", quietly=TRUE)) stop("Installer le package survey.")
-des <- survey::svydesign(ids=~psu, strata=~strate, weights=~w, data=samp, nest=TRUE)
+samp$fpc1 <- 8\nsamp$fpc2 <- 5\ndes <- survey::svydesign(ids=~psu+id, strata=~strate, fpc=~fpc1+fpc2, weights=~w, data=samp, nest=TRUE)
 est <- survey::svymean(~y, des)
 stopifnot(is.finite(as.numeric(coef(est))), is.finite(as.numeric(survey::SE(est))))
 
