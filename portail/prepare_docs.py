@@ -16,8 +16,11 @@ SOURCE_DIRS = [
     "01-REFERENCES-INTERNATIONALES",
     "02-ANALYSE-DES-18-CHAPITRES",
     "03-PROCEDURES-METHODOLOGIQUES-INSTAD",
+    "05-OUTILS-ET-CANEVAS",
     "06-COLLECTE-DES-DONNEES",
 ]
+
+EXCLUDED_FILES = {"MOD-08-cahier-tests-techniques.md"}
 
 CHAPTER_TITLES = [
     "Introduction",
@@ -53,9 +56,16 @@ def main():
         for path in source.rglob("*.md"):
             if any(part.startswith(".") for part in path.relative_to(ROOT).parts):
                 continue
+            if path.name in EXCLUDED_FILES:
+                continue
             target = CONTENT / path.relative_to(ROOT)
             target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(path, target)
+            text = path.read_text(encoding="utf-8")
+            text = text.replace(
+                "[MOD-08-cahier-tests-techniques.md](MOD-08-cahier-tests-techniques.md)",
+                "Le canevas de tests techniques est exclu de cette bibliothèque publique."
+            )
+            target.write_text(text, encoding="utf-8")
             copied += 1
 
     chapter_lines = [
