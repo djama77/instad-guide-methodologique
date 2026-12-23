@@ -1,6 +1,6 @@
 # Registre d’avancement des livrables
 
-**État de référence :** branche `main` au commit `8bc409afb1e47c25a5d2769f8d31375064fd3ef0` ; les chapitres 8 à 14 sont intégrés dans `main`. Le chapitre 15 est préparé sur une branche dédiée et proposé en Pull Request.  
+**État de référence :** branche `main` au 23 décembre 2026, après fusion des PR n°23 à 26. Les chapitres 0 à 6 et 8 à 17 sont présents dans `main` ; le chapitre 7 reste dans la PR n°13 ouverte.  
 **Statut du registre :** outil de suivi documentaire, non décision institutionnelle.
 
 ## Légende
@@ -14,7 +14,7 @@
 
 | Chapitre | État constaté | Éléments repérés | Travaux à prévoir |
 |---:|---|---|---|
-| 0 — Introduction | Dossier complété dans la PR en cours | Analyse détaillée, adaptation Djibouti, 20 exigences, 20 indicateurs de suivi, correspondance GSBPM et références | Revue transversale et validation institutionnelle éventuelle |
+| 0 — Introduction | Intégré dans main (PR n°26) | Analyse détaillée, adaptation Djibouti, 20 exigences, 20 indicateurs de suivi, correspondance GSBPM et références | Revue transversale et validation institutionnelle éventuelle |
 | 1 — Paysage des enquêtes | Partiel | Analyse détaillée, exigences fonctionnelles | Compléter et vérifier les livrables manquants |
 | 2 — Besoins et lancement | Dossier présent | Analyse, adaptation, exigences, indicateurs, GSBPM, références, procédure et modèles | Relecture de cohérence et validation des références |
 | 3 — Gestion des enquêtes | Partiel | Analyse, exigences, modèles opérationnels | Examiner les procédures, indicateurs, adaptation et références manquants |
@@ -31,7 +31,7 @@
 | 14 — Mesure du patrimoine | Intégré dans main (PR n°22) | Analyse, adaptation, 32 exigences, 26 indicateurs, PROC-14 et 12 canevas | Revue méthodologique et validation institutionnelle éventuelle |
 | 15 — Perspective de genre | Intégré dans main (PR n°23) | Analyse, adaptation, exigences, indicateurs, PROC-15 et canevas |
 | 16 — Personnes déplacées de force | Intégré dans main (PR n°24) | Analyse détaillée, adaptation Djibouti, 38 exigences, 28 indicateurs, PROC-16 et 12 canevas |
-| 17 — Enquêtes dans les petits États insulaires en développement | Dossier préparé dans la PR en cours | Analyse, adaptation sélective pour Djibouti, 38 exigences, 30 indicateurs, PROC-17 et 12 canevas |
+| 17 — Enquêtes dans les petits États insulaires en développement | Intégré dans main (PR n°25) | Analyse, adaptation sélective pour Djibouti, 38 exigences, 30 indicateurs, PROC-17 et 12 canevas |
 
 ## Contrôles transversaux à effectuer
 
