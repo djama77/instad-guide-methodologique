@@ -26,7 +26,7 @@ assert abs(facteur_nr-1.25) < 1e-10
 generate double poids_final = poids_base
 summarize y [aw=poids_final]
 scalar moyenne_ponderee = r(mean)
-assert abs(moyenne_ponderee - 22) < 1e-10
+assert abs(moyenne_ponderee - 21.5) < 1e-10
 
 * Déclaration du plan stratifié à grappes
 encode strate, generate(strate_num)

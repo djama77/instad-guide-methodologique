@@ -21,8 +21,8 @@
 - Poids de base : 1 / 0,25 = 4.
 - Facteur de non-réponse hypothétique : 1 / 0,80 = 1,25.
 - Poids ajusté hypothétique : 4 × 1,25 = 5.
-- Moyenne de la variable y : 22.
-- Total pondéré avec poids 4 : 2 112.
+- Moyenne de la variable y : 21,5.
+- Total pondéré avec poids 4 : 2 064.
 
 ## Journal d'exécution à compléter
 
