@@ -90,3 +90,78 @@ Le workflow GitHub Actions vérifie les liens Markdown. Son succès ne contrôle
 Cet audit initial est principalement structurel et documentaire. Il ne certifie pas l'exactitude de toutes les méthodes, formules, références ni procédures de chaque chapitre. Une deuxième phase devra examiner les contenus complets chapitre par chapitre et confronter les recommandations aux textes nationaux et aux capacités réelles de l'INSTAD.
 
 Aucune proposition de ce dépôt ne devient une procédure officielle sans validation formelle par l'autorité compétente. La présente correction du suivi documentaire ne vaut pas validation institutionnelle.
+
+
+## 7. Revue approfondie — chapitres 0 à 6
+
+La revue ci-dessous confronte l'architecture et les contenus déposés au plan officiel du manuel ONU (chapitres 0 à 6). Elle constitue une revue documentaire ciblée, non une certification de chaque calcul ou de chaque référence externe.
+
+### Chapitre 0 — Introduction
+**Appréciation : satisfaisant sur le fond introductif.**
+- Le dossier couvre le but, le public, les caractéristiques, la structure et l'articulation avec le GSBPM.
+- L'adaptation nationale rappelle correctement le périmètre limité aux enquêtes ménages et individus, la nécessité de références complémentaires et la distinction entre proposition et règle adoptée.
+- À améliorer : transformer les principes transversaux en renvois explicites vers les chapitres techniques concernés ; éviter de dupliquer les mêmes prescriptions dans plusieurs dossiers.
+
+### Chapitre 1 — Paysage des enquêtes
+**Appréciation : contenu largement aligné, mais présentation à harmoniser.**
+- Les neuf thèmes du plan officiel sont repérables : principes, qualité, probabiliste/non probabiliste, modes, inclusion, charge, paradata/métadonnées, communication et interopérabilité.
+- L'analyse contient une adaptation Djibouti et des modules fonctionnels, mais le titre du fichier est en anglais alors que le contenu est en français.
+- Le dossier est structurellement plus léger que les chapitres suivants : pas de README ni de fichiers autonomes d'adaptation, d'indicateurs ou de références. Cela ne signifie pas que les thèmes sont absents du texte ; ils ne sont simplement pas livrés sous forme de documents séparés.
+- À améliorer : harmoniser le titre en français, ajouter un README d'orientation et distinguer clairement les exigences du manuel des modules logiciels proposés.
+
+### Chapitre 2 — Évaluation des besoins et lancement
+**Appréciation : dossier relativement complet et bien structuré.**
+- Les sept sections officielles sont couvertes, y compris les huit critères de décision, les prochaines étapes et les études de cas.
+- Les indicateurs précisent définitions, dénominateurs, sources et périodicités ; les cibles sont laissées à une décision institutionnelle, ce qui est prudent.
+- Les propositions d'assistance par IA sont des extensions nationales/numériques, et non des prescriptions du manuel. Cette séparation doit rester visible dans tout futur développement.
+- À améliorer : ajouter un contrôle systématique de traçabilité des études de cas (source, date, lien, page) et vérifier que chaque décision de poursuivre, reporter ou refuser conserve une justification.
+
+### Chapitre 3 — Gestion des enquêtes
+**Appréciation : couverture substantielle, mais livrables documentaires à harmoniser.**
+- Les huit sections du manuel sont présentes, de la définition de la gestion à la clôture du projet.
+- L'analyse traite de la gouvernance, des fonctions, du calendrier, du budget, des risques, des tests, du suivi, des incidents et de l'archivage.
+- Des modèles opérationnels (RACI, risques, incidents, fiche test, clôture et rapports) sont présents.
+- Le titre « INSTAD-SURVEY-AI » et l'architecture d'assistance IA constituent un choix de conception du dépôt, pas un élément normatif du manuel ONU. Il faut préserver cette distinction et ne pas laisser entendre qu'un système de ce nom est déjà adopté ou déployé.
+- À améliorer : créer un README, une fiche d'adaptation nationale autonome et un tableau d'indicateurs autonome ; vérifier les rôles proposés contre l'organigramme et les délégations en vigueur avant tout usage.
+
+### Chapitre 4 — Conception des questionnaires
+**Appréciation : dossier robuste et assez complet.**
+- Les sections 4.1 à 4.10 sont identifiées, notamment le contenu, le papier, l'électronique, la traduction, les tests, le choix du mode, la programmation et les ressources.
+- Les modèles du chapitre 4 sont référencés dans l'analyse ; le dispositif couvre la traçabilité des versions et les tests.
+- Les références complémentaires (TRAPD, entretiens cognitifs, MICS, etc.) doivent être vérifiées dans une bibliographie avec références complètes et liens stables.
+- À améliorer : s'assurer que chaque traduction et adaptation linguistique conserve un glossaire, une décision d'arbitrage et une preuve de test cognitif/prétest lorsque ces étapes sont requises.
+
+### Chapitre 5 — Bases de sondage et échantillonnage
+**Appréciation : bonne couverture des concepts fondamentaux ; l'exemple national fictif doit rester strictement pédagogique.**
+- L'analyse couvre population cible, base, unités, probabilités, erreurs de couverture, bases aréolaires et multiples, tirages simples, systématiques, stratifiés, en grappes, à plusieurs degrés, PPS, phases, taille, DEFF et reproductibilité.
+- L'exemple de plan d'enquête est explicitement déclaré fictif. Les calculs de probabilités et poids présentés pour des zones de tailles égales sont cohérents avec les hypothèses pédagogiques affichées.
+- Le code PPS doit néanmoins être testé sur un environnement R documenté, notamment avec les cas de certitude et les probabilités de premier degré ; la formule simple ne s'applique pas sans adaptation lorsque des probabilités dépassent 1.
+- À améliorer : compléter l'exemple par un calcul de précision fondé sur un indicateur principal, un DEFF justifié et des domaines prioritaires. Sans ces éléments, la taille 1 440 ne doit pas être lue comme une recommandation nationale.
+
+### Chapitre 6 — Collecte des données
+**Appréciation : dossier opérationnel étoffé.**
+- Les sections 6.1 à 6.11 sont couvertes dans l'analyse : planification, équipes, formation, publicité, mise en œuvre, suivi de production, contrôle qualité, crise, approches émergentes et ressources.
+- L'adaptation Djibouti prend en compte les déplacements, les langues, la connectivité, la logistique, les incidents et les responsabilités territoriales sans attribuer automatiquement des pouvoirs aux bureaux régionaux.
+- Neuf procédures et un recueil de modèles sont présents.
+- À améliorer : vérifier que les seuils de suivi, les taux de contrôle et les règles de revisite ne sont pas présentés comme universels ; documenter leur justification et les adapter à chaque enquête.
+
+## 8. Synthèse de la revue des chapitres 0 à 6
+
+| Chapitre | Niveau documentaire observé | Correction prioritaire |
+|---|---|---|
+| 0 | Satisfaisant | Renvois transversaux et réduction des répétitions |
+| 1 | Contenu présent, structure légère | README, titre français, livrables autonomes |
+| 2 | Relativement complet | Traçabilité des études de cas et décisions |
+| 3 | Contenu riche, structure incomplète | README, adaptation et indicateurs autonomes ; statut IA |
+| 4 | Robuste | Bibliographie complète et traçabilité linguistique |
+| 5 | Bon socle méthodologique | Tests du code PPS et dimensionnement de précision |
+| 6 | Opérationnel et détaillé | Justification des seuils et contrôles adaptés aux opérations |
+
+## 9. Décisions de revue proposées
+
+1. Ne pas réécrire les chapitres 0, 2, 4 et 6 sans observation précise : leur architecture est déjà exploitable.
+2. Prioriser l'harmonisation documentaire des chapitres 1 et 3.
+3. Tester le code et les exemples du chapitre 5 avec des données synthétiques reproductibles, sans transformer les valeurs fictives en paramètres nationaux.
+4. Organiser une revue croisée des indicateurs et procédures des chapitres 2 à 6 afin d'éviter les seuils génériques et les responsabilités non fondées.
+5. Conserver toutes les propositions comme projets de travail jusqu'à validation formelle.
+
