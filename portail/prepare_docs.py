@@ -88,7 +88,7 @@ def main():
             files = sorted(folder.rglob("*.md"))
             if files:
                 for file in files:
-                    rel = file.relative_to(DOCS).as_posix()
+                    rel = "../" + file.relative_to(DOCS).as_posix()
                     label = file.stem.replace("-", " ").replace("_", " ").capitalize()
                     chapter_lines.append(f"- [{label}]({rel})")
             else:
