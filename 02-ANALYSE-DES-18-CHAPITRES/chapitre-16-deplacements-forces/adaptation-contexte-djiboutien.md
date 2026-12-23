@@ -1,99 +1,67 @@
 # Adaptation proposée au contexte djiboutien — Chapitre 16
 
-## 1. Objet et réserve préalable
+## 1. Réserve préalable
 
-Ce document examine les conditions dans lesquelles l’INSTAD pourrait améliorer l’inclusion statistique des personnes déplacées de force dans les enquêtes auprès des ménages et des individus. Il ne prétend pas décrire la situation actuelle des populations concernées, leurs effectifs, leurs localisations ou leurs statuts juridiques à Djibouti. Ces éléments doivent être établis à partir de sources officielles actualisées et d’une concertation autorisée.
+Ce document ne prétend pas décrire les effectifs, la localisation ou les statuts juridiques actuels des populations concernées à Djibouti. Ces informations doivent être vérifiées à partir de sources officielles actualisées et dans le cadre d’une concertation autorisée. Il ne crée aucune compétence nouvelle pour l’INSTAD et ne confère aucun accès automatique aux fichiers des autorités ou partenaires humanitaires.
 
-Les propositions ci-dessous ne créent aucune compétence nouvelle pour l’INSTAD et ne confèrent aucun droit d’accès automatique aux fichiers détenus par les autorités ou les partenaires humanitaires.
+## 2. Étude de faisabilité à conduire
 
-## 2. Enjeux statistiques à examiner
+Avant toute opération, l’INSTAD pourrait examiner :
+- les populations et catégories statistiques pertinentes ;
+- leur couverture dans les bases de sondage nationales ;
+- les lacunes concernant les camps, sites, zones urbaines, zones rurales et ménages hôtes ;
+- les besoins d’information sur conditions de vie, pauvreté, emploi, éducation, santé, logement, documentation et accès aux services ;
+- les risques de divulgation, réutilisation et sécurité ;
+- les capacités linguistiques, logistiques, financières et techniques.
 
-Avant toute opération, une étude de faisabilité pourrait examiner :
-- la présence éventuelle de réfugiés, demandeurs d’asile, personnes déplacées internes et populations apparentées dans les différentes formes d’habitat ;
-- leur inclusion ou leur exclusion dans les bases de sondage utilisées pour les enquêtes nationales ;
-- la possibilité d’identifier les personnes au niveau individuel sans les stigmatiser ;
-- les besoins de données sur les conditions de vie, la pauvreté, l’emploi, l’éducation, la santé, le logement, la documentation et l’accès aux services ;
-- les risques de confidentialité et de réutilisation non statistique des données ;
-- les capacités linguistiques, logistiques, financières et techniques nécessaires.
+Cette étude ne doit pas aboutir à la création d’une liste publique de personnes ou de ménages.
 
-L’étude ne doit pas demander la constitution d’une liste publique de personnes ou de ménages.
-
-## 3. Architecture institutionnelle à proposer
-
-Une répartition des rôles pourrait être examinée et formalisée par les autorités compétentes :
+## 3. Architecture institutionnelle à examiner
 
 | Fonction | Rôle envisageable | Réserve |
 |---|---|---|
-| INSTAD | Définition des concepts statistiques, conception du plan de sondage, collecte statistique, traitement, analyse et diffusion agrégée | Selon son mandat et les autorisations applicables |
-| Autorités publiques compétentes | Autorisations, cadre juridique, coordination nationale | Compétences à confirmer juridiquement |
-| Organismes de protection et partenaires humanitaires | Expertise contextuelle, information sur les besoins, appui linguistique et protection selon mandat | Aucun transfert automatique de fichiers individuels |
-| Communautés concernées | Consultation sur la compréhension des questions, langues, acceptabilité et risques | Participation volontaire et sans pression |
-| Comité technique de l’opération | Revue des définitions, méthodes, risques et résultats | Composition et mandat à approuver |
+| INSTAD | Concepts statistiques, plan de sondage, collecte, traitement, analyse et diffusion agrégée | Dans les limites de son mandat |
+| Autorités publiques compétentes | Autorisations et coordination | Compétences à confirmer juridiquement |
+| Organismes de protection / partenaires | Expertise contextuelle, linguistique et protection selon mandat | Aucun transfert automatique de fichiers individuels |
+| Communautés concernées | Consultation sur langues, compréhension et acceptabilité | Participation volontaire |
+| Comité technique | Revue méthodologique, risques et résultats | Mandat à approuver |
 
-La production statistique doit rester distincte de la gestion de l’assistance, de l’enregistrement administratif et de l’évaluation individuelle des demandes de protection.
+La production statistique doit rester distincte de l’enregistrement administratif, de l’assistance et de l’évaluation individuelle de demandes de protection.
 
 ## 4. Choix du dispositif
 
-### Option A — Inclusion dans une enquête nationale
+**Option A — Enquête nationale inclusive.** À privilégier si la base de sondage peut couvrir les zones et formes d’habitat pertinentes, si l’identification individuelle est possible et si l’échantillon permet les analyses. Examiner les exclusions, ajouter un filtre individuel fondé sur EGRISS et prévoir une surreprésentation si nécessaire.
 
-À privilégier lorsque la base de sondage peut couvrir les zones et formes d’habitat pertinentes, que le questionnaire peut identifier les personnes individuellement et que la taille de l’échantillon permet les analyses prévues.
+**Option B — Enquête spécifique.** À envisager si les besoins ne peuvent être couverts par les enquêtes nationales ou si des caractéristiques détaillées sont requises. Conserver les concepts et standards nationaux et préciser le champ exact de représentativité.
 
-Actions possibles :
-1. examiner les exclusions du champ actuel ;
-2. évaluer la couverture des sites et des zones où vivent les populations concernées ;
-3. ajouter un filtre d’identification individuel fondé sur les recommandations EGRISS ;
-4. prévoir une allocation complémentaire ou une surreprésentation si les estimations désagrégées le nécessitent ;
-5. conserver les modules nationaux pour assurer la comparabilité.
-
-### Option B — Enquête spécifique
-
-À envisager si les besoins ne peuvent être couverts par une enquête nationale ou si une analyse détaillée est nécessaire. L’opération devrait rester alignée sur les concepts, classifications et indicateurs des enquêtes nationales. Le champ de représentativité doit être défini avant la collecte.
-
-### Option C — Étude exploratoire non probabiliste
-
-Une phase qualitative ou exploratoire peut être utile pour comprendre les langues, les termes, les parcours et les difficultés de couverture. Ses résultats ne doivent pas être présentés comme des estimations représentatives de l’ensemble de la population déplacée.
+**Option C — Étude exploratoire.** Une phase qualitative ou non probabiliste peut tester les langues, termes, questions et risques. Ses résultats ne doivent pas être présentés comme représentatifs.
 
 ## 5. Bases de sondage et géographie
 
-Il est proposé d’examiner en priorité des approches géographiques et des listes de logements ou d’abris, lorsque ces sources sont actualisées et légalement accessibles. L’utilisation de fichiers individuels d’enregistrement comme base de sondage doit rester une solution à évaluer avec prudence : couverture, actualité, géocodage, correspondance avec les ménages statistiques et risques de divulgation doivent être documentés.
+Examiner en priorité les bases géographiques, listes de logements et abris lorsque leur actualité et leur accès sont établis. Les fichiers d’enregistrement individuels ne doivent être envisagés qu’après autorisation et évaluation de leur couverture, actualité, géocodage, unité statistique et risque de divulgation.
 
-Pour toute base géographique :
-- préciser la date de référence et les zones couvertes ;
-- cartographier les limites et les éventuelles zones non couvertes ;
-- identifier les abris occupés par plusieurs ménages et les ménages occupant plusieurs abris ;
-- mettre à jour les listes avant sélection ;
-- conserver les probabilités de sélection et documenter les ajustements ;
-- ne jamais inférer le statut individuel du seul lieu de résidence.
+Documenter les dates de référence, zones couvertes, exclusions, ménages partageant un abri, ménages occupant plusieurs abris et probabilités de sélection. Ne jamais déduire le statut individuel du lieu de résidence.
 
 ## 6. Questionnaire et langues
 
-Un module d’identification individuel doit être élaboré à partir des questions standardisées recommandées par EGRISS et testé localement. Les questions migratoires ordinaires ne doivent pas être utilisées seules comme substitut. Les questions doivent distinguer les catégories pertinentes, sans exiger des récits détaillés d’événements traumatiques.
+Construire le module d’identification individuel à partir des recommandations standardisées EGRISS. Les questions migratoires ordinaires ou une simple auto-identification ne suffisent pas. Les questions doivent mesurer les faits nécessaires à la classification sans demander des récits traumatiques inutiles.
 
-Les modules existants pourraient être adaptés sur :
-- le niveau d’instruction acquis dans différents systèmes éducatifs ;
-- les expériences professionnelles et lieux d’exercice ;
-- les chocs et événements ayant conduit au déplacement, avec catégories non intrusives ;
-- la documentation disponible, sans contrôle ni photographie des documents ;
-- l’aide reçue et l’accès aux services, en distinguant les sources et périodes.
+Adapter, si besoin, les modules sur :
+- niveaux d’instruction obtenus dans différents systèmes éducatifs ;
+- parcours professionnels et lieux d’activité ;
+- chocs et événements de déplacement ;
+- documentation disponible, sans contrôle ni photographie des documents ;
+- aide reçue et accès aux services, avec périodes et sources définies.
 
-Les langues de passation doivent être identifiées par une étude préparatoire. Les versions traduites doivent faire l’objet d’une revue bilingue, de tests cognitifs et d’un pilote.
+Identifier les langues effectivement parlées. Les traductions doivent être relues, testées cognitivement et pilotées.
 
-## 7. Protection des données et principe de séparation
+## 7. Protection des données
 
-Le protocole devra appliquer au minimum :
-- collecte limitée aux variables indispensables ;
-- consentement libre et information claire sur la finalité statistique ;
-- absence de promesse d’aide, de protection ou de régularisation ;
-- identifiants directs conservés séparément des réponses ;
-- chiffrement des appareils et des transmissions ;
-- accès par rôle et journalisation des consultations ;
-- suppression sécurisée des fichiers de localisation et listes de contact dès qu’ils ne sont plus nécessaires ;
-- résultats diffusés uniquement sous forme agrégée, avec contrôle du risque de ré-identification ;
-- procédure d’incident et protocole de sauvegarde approuvés avant le terrain.
+Prévoir : minimisation des variables, information claire et consentement libre, séparation des identifiants et réponses, chiffrement, accès selon les rôles, journalisation, limitation des coordonnées précises, durée de conservation approuvée, suppression sécurisée, procédure d’incident et contrôle de divulgation avant publication.
 
-Aucune donnée individuelle collectée à des fins statistiques ne doit être communiquée pour une décision d’assistance, de contrôle migratoire, de statut ou d’application de la loi, sauf base juridique explicite, analyse de nécessité et garanties approuvées par les autorités compétentes. La présente proposition ne tranche pas ces questions juridiques.
+Aucune donnée individuelle collectée à des fins statistiques ne doit être réutilisée pour une décision d’assistance, de contrôle migratoire ou de statut, sauf base juridique explicite, analyse de nécessité et garanties approuvées. Ce document ne tranche pas les questions juridiques.
 
-## 8. Conditions préalables à toute opération
+## 8. Conditions préalables
 
 1. Note de besoin et décision sur l’option retenue.
 2. Cartographie des acteurs et vérification du cadre juridique.
@@ -101,13 +69,13 @@ Aucune donnée individuelle collectée à des fins statistiques ne doit être co
 4. Protocole de gouvernance et de partage des données, le cas échéant.
 5. Plan de sondage et note sur la représentativité.
 6. Questionnaire, traductions et tests.
-7. Plan de formation, supervision et référencement des situations de détresse, si un dispositif d’orientation est autorisé.
-8. Budget complet et calendrier réaliste.
-9. Plan de traitement, d’analyse et de diffusion sécurisée.
-10. Validation formelle avant le lancement.
+7. Formation, supervision et procédure de gestion des situations de détresse.
+8. Budget et calendrier.
+9. Plan de traitement, analyse et diffusion sécurisée.
+10. Validation formelle avant lancement.
 
-## 9. Recommandation de travail
+## 9. Recommandation
 
-La première étape recommandée est une étude de faisabilité statistique et juridique pilotée par l’INSTAD dans le cadre de son mandat, avec consultation des autorités et organismes compétents. Il serait prématuré de programmer immédiatement une enquête spécifique ou d’intégrer des variables sensibles dans une enquête nationale sans cette étude.
+La première étape recommandée est une étude de faisabilité statistique et juridique conduite par l’INSTAD dans le cadre de son mandat, avec consultation des autorités et organismes compétents. Il serait prématuré de lancer une enquête spécifique ou d’introduire des variables sensibles sans cette étude.
 
-**Statut :** adaptation proposée pour discussion. Elle ne décrit pas une organisation institutionnelle existante et ne constitue pas une procédure approuvée.
+**Statut :** proposition pour discussion, non procédure institutionnelle approuvée.

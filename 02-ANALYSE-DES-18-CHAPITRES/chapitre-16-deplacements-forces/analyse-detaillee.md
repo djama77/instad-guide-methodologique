@@ -1,148 +1,84 @@
 # Analyse détaillée — Chapitre 16 : Enquêtes auprès des personnes déplacées de force
 
-## 1. Référence, portée et limites
+**Source :** UNSD (2026), *Handbook of Surveys on Households and Individuals: Foundations and Emerging Approaches*, chapitre 16, p. 16-1 à 16-12. Auteurs : Andrej Kveder (UNHCR) et Felix Schmieding (World Bank–UNHCR Joint Data Center on Forced Displacement).
 
-Le chapitre 16 du *Handbook of Surveys on Households and Individuals: Foundations and Emerging Approaches* (UNSD, version finale de travail soumise à la 57e session de la Commission de statistique, 2026) est intitulé *Surveys of Forcibly Displaced People*. Il couvre les pages 16-1 à 16-12. Les auteurs indiqués sont Andrej Kveder (UNHCR) et Felix Schmieding (Joint Data Center on Forced Displacement de la Banque mondiale et du HCR).
+## 1. Portée
 
-Il s’agit d’un chapitre consacré aux enquêtes auprès des ménages et des individus. Il ne remplace pas les normes juridiques relatives à l’asile, à la protection internationale, aux déplacements internes ou à l’apatridie. Le rôle statistique consiste à produire des informations fiables, comparables et protégées, non à déterminer un statut juridique individuel.
+Le chapitre traite des enquêtes auprès des personnes déplacées de force (FDP), en distinguant les réfugiés et populations apparentées, les demandeurs d’asile et les personnes déplacées internes (PDI). Il vise leur inclusion dans les statistiques officielles, sans confondre classification statistique, statut juridique, enregistrement administratif et accès à l’assistance.
 
-## 2. Pourquoi une approche spécifique ? (section 16.1)
+## 2. Pourquoi une approche spécifique ? (16.1)
 
-Les personnes déplacées de force peuvent être exclues des enquêtes ordinaires : camps et sites gérés absents des bases de sondage, populations dispersées non identifiées dans les ménages hôtes, effectifs échantillonnés insuffisants pour des analyses fiables. Cette invisibilité empêche de mesurer leurs conditions de vie et les écarts d’accès aux services.
+Les personnes déplacées peuvent être absentes des bases de sondage : camps et sites exclus des enquêtes ordinaires, personnes dispersées parmi les ménages hôtes non identifiées, ou échantillons trop faibles pour une analyse statistique. Cette invisibilité empêche de mesurer leurs conditions de vie et les inégalités d’accès aux services. Le chapitre s’inscrit dans le principe « Leave No One Behind » et les travaux de l’EGRISS.
 
-Le chapitre s’inscrit dans le principe « Leave No One Behind » et les travaux du Groupe d’experts sur les statistiques relatives aux réfugiés, aux personnes déplacées internes et à l’apatridie (EGRISS). Les recommandations internationales servent à harmoniser les concepts, les catégories et les méthodes.
+## 3. Enquête nationale ou enquête autonome ? (16.2)
 
-## 3. Enquête nationale intégrée ou enquête autonome ? (section 16.2)
+L’inclusion dans les enquêtes nationales est souvent plus durable et comparable. Elle peut exiger : extension du champ aux camps/sites, questions individuelles d’identification et suréchantillonnage pour obtenir une précision suffisante. Une enquête autonome se justifie lorsque la périodicité des enquêtes nationales ne répond pas au besoin ou que des caractéristiques spécifiques doivent être mesurées. Elle doit conserver les concepts et standards des enquêtes nationales.
 
-### 3.1 Inclusion dans les enquêtes nationales
+L’arbitrage doit reposer sur les besoins d’information, le champ, les bases disponibles, les coûts, le calendrier, la faisabilité et les risques de protection.
 
-L’inclusion peut reposer sur trois leviers complémentaires :
-- élargir la base de sondage aux camps et sites qui en étaient exclus ;
-- ajouter des questions permettant d’identifier les personnes concernées au niveau individuel ;
-- prévoir une surreprésentation de la population cible lorsque les analyses désagrégées exigent une taille suffisante.
-
-Si l’objectif est seulement d’estimer la présence ou la prévalence du déplacement, l’extension de la couverture et l’identification peuvent parfois suffire. Pour analyser la pauvreté, l’éducation, l’emploi, la santé ou les conditions de logement au sein de la population déplacée, un effectif plus important est souvent nécessaire.
-
-### 3.2 Enquête autonome
-
-Une enquête dédiée peut être justifiée si le calendrier d’une enquête nationale ne correspond pas aux besoins, ou si les dimensions à mesurer nécessitent un instrument plus spécifique. Elle doit néanmoins conserver les concepts, définitions et standards des enquêtes nationales afin de permettre des comparaisons pertinentes.
-
-### 3.3 Arbitrage
-
-L’option doit être choisie après examen du besoin d’information, de la population cible, des bases disponibles, de la faisabilité, des coûts, de la périodicité et des risques de protection. Une enquête autonome ne doit pas être choisie uniquement parce qu’elle paraît plus simple à organiser.
-
-## 4. Définitions statistiques (section 16.3)
+## 4. Définitions (16.3)
 
 ### 4.1 Réfugiés et populations apparentées
-
-La catégorie statistique peut inclure, selon les recommandations internationales et le besoin d’information, les réfugiés, demandeurs d’asile, personnes bénéficiant de formes complémentaires ou temporaires de protection, personnes retournées après une recherche de protection internationale, anciens réfugiés naturalisés, enfants nés de parents réfugiés et membres de famille réunifiés. Les catégories fines ou regroupées doivent être définies avant la collecte.
+Selon les besoins et les recommandations internationales, la population statistique peut inclure réfugiés, demandeurs d’asile, personnes bénéficiant de protections complémentaires ou temporaires, personnes retournées après une recherche de protection internationale, anciens réfugiés naturalisés, enfants de parents réfugiés et membres de famille réunifiés. Le niveau de détail doit être décidé avant la collecte.
 
 ### 4.2 Personnes déplacées internes
+Les PDI ont été contraintes de quitter leur résidence habituelle sans franchir une frontière internationale. Les catégories peuvent distinguer le lieu de déplacement, le lieu de retour et un autre lieu de résidence. Leur situation n’est pas nécessairement formalisée par une procédure administrative.
 
-Les personnes déplacées internes ont été contraintes de quitter leur lieu de résidence habituelle sans franchir une frontière internationale. Les catégories statistiques peuvent distinguer les personnes vivant dans un lieu de déplacement, un lieu de retour ou un autre lieu de résidence. Contrairement au statut de réfugié, la situation de déplacement interne n’est pas toujours formellement établie par une procédure administrative.
-
-### 4.3 Statut individuel et ménages mixtes
-
-Le déplacement est une expérience individuelle. Il peut concerner certains membres d’un ménage et pas les autres. Il faut distinguer au minimum :
-- ménage comprenant au moins une personne déplacée ;
-- ménage dirigé par une personne déplacée, si cette variable est disponible et pertinente ;
-- ménage accueillant une ou plusieurs personnes déplacées.
-
-Ces catégories de ménages sont des variables analytiques complémentaires ; elles ne remplacent jamais l’identification individuelle.
+### 4.3 Ménages mixtes
+Le déplacement est individuel. Il ne faut pas attribuer automatiquement le statut du chef de ménage à tous les membres. Distinguer, selon les besoins, les ménages comprenant une personne déplacée, les ménages dirigés par une personne déplacée et les ménages hôtes.
 
 ### 4.4 Camps et sites
+La résidence en camp ne signifie pas que toutes les personnes sont déplacées ni que les ménages ne peuvent pas être mesurés selon les concepts usuels. Plusieurs ménages peuvent partager un abri ; un ménage peut aussi occuper plusieurs abris. Ces cas affectent la sélection et les poids.
 
-Un camp ne doit pas être assimilé automatiquement à un logement collectif exclu des enquêtes ménages. Les personnes vivant dans les camps peuvent former des ménages au sens statistique. Le protocole doit cependant vérifier les situations où plusieurs ménages partagent un abri ou un ménage occupe plusieurs abris.
+## 5. Échantillonnage (16.4)
 
-## 5. Échantillonnage (section 16.4)
+Les plans probabilistes sont réalisables et à privilégier pour les statistiques officielles. Les méthodes de convenance ou boule de neige ne permettent pas, à elles seules, des estimations représentatives.
 
-### 5.1 Principe général
+Dans les camps, les bases géographiques, la cartographie et le dénombrement des logements ou abris sont souvent préférables aux listes nominatives d’enregistrement, qui peuvent être incomplètes et ne pas correspondre aux ménages statistiques. Les empreintes de bâtiments ou bases de parcelles exigent une vérification de leur actualité et de leur couverture.
 
-Les méthodes probabilistes sont possibles et préférables pour produire des statistiques officielles représentatives. Les méthodes de convenance et boule de neige peuvent éventuellement contribuer à une exploration qualitative ou à une étude non probabiliste explicitement qualifiée, mais ne justifient pas des estimations représentatives.
+Pour les personnes dispersées dans les communautés hôtes, le chapitre présente une stratégie de suréchantillonnage des unités primaires susceptibles de contenir des personnes déplacées, complétée par un filtre au dénombrement des ménages. Les probabilités de sélection doivent être connues et intégrées aux poids.
 
-### 5.2 Population en camps ou sites
+La représentativité doit être limitée au champ effectivement couvert. Un échantillon de zones à forte concentration ne représente pas automatiquement toutes les personnes déplacées du pays.
 
-Les bases de sondage géographiques sont souvent préférables aux listes nominatives d’enregistrement, qui peuvent comporter des lacunes de couverture et ne correspondent pas nécessairement aux ménages statistiques. Pour les sites de petite taille, une cartographie et un dénombrement des abris peuvent être appropriés. Pour les sites plus grands, des plans, bases de parcelles ou empreintes de bâtiments peuvent être examinés, sous réserve d’évaluer leur actualité et leur couverture.
+## 6. Questionnaire (16.5)
 
-Il faut contrôler les cas de plusieurs ménages dans un abri et de ménages répartis sur plusieurs abris, puis ajuster les probabilités de sélection et les poids lorsque nécessaire.
+L’adaptation d’une enquête nationale peut rester limitée : identification individuelle, langues, scolarité acquise dans plusieurs pays, parcours professionnels, chocs, consommation et aide reçue.
 
-### 5.3 Population dispersée dans les communautés hôtes
-
-Les personnes déplacées vivant parmi la population générale sont difficiles à suréchantillonner. Le chapitre propose notamment de sous-stratifier les unités primaires selon la probabilité de présence de personnes déplacées, d’allouer un échantillon complémentaire aux zones concernées et d’intégrer un filtre au dénombrement des ménages. La sélection doit conserver des probabilités connues.
-
-### 5.4 Limites des listes administratives
-
-Les registres peuvent être incomplets, non géocodés, non actualisés ou non compatibles avec la notion statistique de ménage. Leur usage comme base de sondage exige une autorisation, une analyse de couverture, un examen de la compatibilité des unités et une protection stricte. Les listes ne doivent pas être copiées dans les outils de collecte ordinaires sans protocole approuvé.
-
-### 5.5 Représentativité
-
-Un échantillon construit uniquement dans les zones de forte concentration ne représente pas nécessairement toutes les personnes déplacées du pays. Le champ couvert, les zones non couvertes et les limites d’inférence doivent être publiés clairement.
-
-## 6. Conception du questionnaire (section 16.5)
-
-### 6.1 Adaptation des modules ordinaires
-
-L’inclusion dans une enquête nationale ne nécessite généralement pas de remplacer tous les modules. Des adaptations limitées peuvent porter sur les niveaux d’éducation acquis dans différents pays, les antécédents professionnels, certains biens de consommation, les chocs ayant provoqué le déplacement et l’aide reçue.
-
-### 6.2 Identification individuelle
-
-Les quatre principes essentiels sont :
-1. le statut du chef de ménage ne suffit pas à caractériser tous les membres ;
-2. le fait d’habiter dans un camp ne suffit pas à établir le statut ;
+Quatre principes d’identification sont essentiels :
+1. le statut du chef de ménage ne suffit pas ;
+2. le lieu de résidence ou le camp ne suffit pas ;
 3. les questions migratoires générales ne suffisent pas ;
-4. demander simplement à une personne si elle est « déplacée » n’est pas une méthode d’identification suffisante.
+4. l’auto-identification par une seule question n’est pas adéquate.
 
-Un ensemble de questions individuelles standardisées doit être défini à partir des recommandations EGRISS et testé cognitivement et sur le terrain. Les questions doivent porter sur les faits nécessaires à la classification statistique, sans demander des détails traumatiques inutiles.
+Un ensemble de questions individuelles doit être défini à partir des recommandations EGRISS, testé cognitivement et sur le terrain. Les détails traumatiques non nécessaires doivent être évités.
 
-### 6.3 Documentation
+La disponibilité de documents peut être étudiée comme indicateur d’accès aux droits et services. L’absence de document ne doit jamais entraîner l’exclusion de l’enquête. Les intentions de retour, d’intégration locale ou d’installation ailleurs peuvent être mesurées, mais le manuel précise qu’il n’existe pas encore de standard établi pour leur mesure.
 
-La disponibilité de documents d’identité, d’enregistrement ou de séjour peut être étudiée comme dimension d’accès aux droits et services. L’absence de document ne doit jamais entraîner l’exclusion de l’enquête ni être interprétée comme une preuve d’irrégularité.
+## 7. Collecte (16.6)
 
-### 6.4 Intentions futures
+La compétence linguistique des enquêteurs est essentielle. La formation doit couvrir le contexte du déplacement, la neutralité, la conduite d’entretien sans pression, la gestion de situations de détresse, la localisation sécurisée et la protection des données.
 
-Les intentions de retour, d’intégration locale ou d’installation ailleurs peuvent être pertinentes pour l’analyse des trajectoires. Le manuel précise qu’il n’existe pas encore de standard établi pour leur mesure. Les résultats doivent donc être présentés comme déclarations à un moment donné, non comme prédictions de comportements futurs.
+Les autorisations d’accès aux camps/sites peuvent être distinctes. L’information du public doit utiliser des canaux adaptés et ne pas laisser croire que la participation ouvre droit à une aide ou à un statut.
 
-### 6.5 Traduction
+Les données personnelles exigent des procédures détaillées : partage des listes, stockage, accès, conservation, suppression et gestion des incidents. Les identifiants directs et coordonnées précises doivent être séparés des réponses analytiques.
 
-Les langues effectivement parlées doivent être recensées et couvertes par des traductions testées. La traduction doit préserver le sens des catégories et éviter les termes stigmatisants. La rétrotraduction seule ne remplace pas les tests cognitifs et les essais pilotes.
+Le manuel souligne le dilemme entre sauvegarde et anonymat : les violations observées peuvent être rapportées sous forme agrégée ; la transmission de données personnelles à une agence de protection doit être réservée aux situations où la personne demande explicitement de l’aide, selon un protocole autorisé et sécurisé.
 
-## 7. Collecte des données (section 16.6)
+## 8. Correspondance au processus statistique
 
-### 7.1 Sélection des enquêteurs
-
-La compétence linguistique est essentielle. La composition des équipes doit aussi tenir compte du contexte local et éviter les situations où la présence d’un enquêteur peut exposer ou mettre mal à l’aise le répondant. L’appariement ethnique n’est pas une règle automatique ; il s’évalue selon les risques et le contexte.
-
-### 7.2 Formation
-
-La formation doit couvrir le déplacement forcé, les sensibilités et vulnérabilités, la neutralité, la conduite d’entretiens sans pression, la gestion des situations de détresse, les protocoles de localisation et la protection des données. Les enquêteurs ne sont pas des agents de protection ni des évaluateurs d’éligibilité à l’assistance.
-
-### 7.3 Autorisations et information
-
-L’accès aux camps et sites peut nécessiter des autorisations distinctes. La communication doit utiliser des canaux adaptés, sans laisser entendre que la participation donne droit à une aide, à un statut ou à un avantage administratif.
-
-### 7.4 Protection des données
-
-Les procédures doivent préciser la collecte, la transmission, l’accès, le stockage, la durée de conservation, la suppression et la gestion des incidents. Les listes nominatives et coordonnées précises doivent être séparées des données analytiques, chiffrées et accessibles au strict besoin d’en connaître.
-
-### 7.5 Sauvegarde et éthique
-
-Une enquête peut révéler des situations de violence ou de violation de droits. Les protocoles doivent concilier confidentialité, anonymat et devoirs de protection applicables. Le manuel recommande le signalement agrégé des violations observées ; la transmission de données personnelles à une agence de protection ne doit intervenir que dans les situations où la personne demande explicitement de l’aide et selon un protocole autorisé et sécurisé.
-
-## 8. Correspondance avec le processus statistique
-
-| Phase de travail | Application au chapitre 16 |
+| Phase | Application |
 |---|---|
-| Besoins | Définir les besoins d’information et les utilisateurs |
-| Conception | Définir populations, concepts, champ, questionnaire, plan de sondage et protections |
-| Construction | Préparer outils, traductions, contrôles et systèmes sécurisés |
-| Collecte | Former, obtenir autorisations, informer, enquêter et contrôler |
-| Traitement | Contrôler les classifications individuelles, les poids et les données sensibles |
-| Analyse | Estimer avec le plan de sondage et signaler les limites de couverture |
-| Diffusion | Agréger, contrôler la divulgation et documenter les limites |
-| Évaluation | Examiner qualité, risques, coûts et retour des répondants |
+| Besoins | Définir usages, populations et indicateurs |
+| Conception | Choisir dispositif, concepts, plan de sondage, questionnaire et protections |
+| Construction | Préparer outils, traductions et contrôles |
+| Collecte | Former, autoriser, informer, enquêter et superviser |
+| Traitement | Vérifier classifications, données manquantes et poids |
+| Analyse | Estimer selon le plan et publier les limites |
+| Diffusion | Agréger et contrôler la divulgation |
+| Évaluation | Examiner qualité, coûts, risques et leçons |
 
-## 9. Conclusions méthodologiques
+## 9. Conclusion
 
-Le chapitre 16 ne recommande pas une enquête humanitaire parallèle par principe. Il invite à rendre les enquêtes nationales inclusives lorsque cela est possible, et à recourir à une enquête dédiée lorsque le besoin l’exige. Pour l’INSTAD, toute opération devrait commencer par une décision documentée sur le besoin, le champ, le statut des données, la coopération avec les détenteurs de sources, la méthode d’échantillonnage et les garanties de protection.
+Le chapitre n’impose pas une enquête humanitaire parallèle. Il privilégie l’inclusion dans les enquêtes nationales lorsque faisable, et une enquête dédiée lorsque les besoins le justifient. Toute opération doit documenter le besoin, le champ, les définitions, les autorisations, le plan probabiliste, les langues et les garanties de protection.
 
-**Source primaire :** UNSD (2026), *Handbook of Surveys on Households and Individuals*, chapitre 16, sections 16.1–16.6, p. 16-1 à 16-12. Les développements ci-dessus synthétisent et analysent la source ; ils ne la remplacent pas.
+**Référence complémentaire :** EGRISS (2018) IRRS ; EGRISS (2020) IRIS ; EGRISS (2023) *Compilers’ Manual on Forced Displacement Statistics* et guide d’identification standardisée en enquêtes auprès des ménages.
