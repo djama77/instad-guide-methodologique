@@ -1,0 +1,66 @@
+name: Bibliothèque documentaire — vérification et publication
+
+on:
+  pull_request:
+    paths:
+      - "portail/**"
+      - "01-REFERENCES-INTERNATIONALES/**/*.md"
+      - "02-ANALYSE-DES-18-CHAPITRES/**/*.md"
+      - "03-PROCEDURES-METHODOLOGIQUES-INSTAD/**/*.md"
+      - "06-COLLECTE-DES-DONNEES/**/*.md"
+      - ".github/workflows/deploy-bibliotheque.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "portail/**"
+      - "01-REFERENCES-INTERNATIONALES/**/*.md"
+      - "02-ANALYSE-DES-18-CHAPITRES/**/*.md"
+      - "03-PROCEDURES-METHODOLOGIQUES-INSTAD/**/*.md"
+      - "06-COLLECTE-DES-DONNEES/**/*.md"
+      - ".github/workflows/deploy-bibliotheque.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer MkDocs
+        run: python -m pip install "mkdocs>=1.6,<2"
+      - name: Préparer les documents publics
+        run: python portail/prepare_docs.py
+      - name: Construire le site
+        run: python -m mkdocs build --strict --config-file portail/mkdocs.yml
+      - name: Publier l'artefact Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Déployer sur GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
