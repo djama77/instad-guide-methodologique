@@ -44,7 +44,7 @@ des <- survey::svydesign(
 )
 res <- survey::svymean(~y, des)
 stopifnot(is.finite(as.numeric(coef(res))))
-stopifnot(is.finite(as.numeric(SE(res))))
+stopifnot(is.finite(as.numeric(survey::SE(res))))
 
 cat("TESTS R : REUSSITE\n")
 cat("Moyenne simple/pondérée (poids constants) :", moyenne_ponderee, "\n")
