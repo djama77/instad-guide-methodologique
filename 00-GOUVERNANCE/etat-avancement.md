@@ -1,6 +1,6 @@
 # Registre d’avancement des livrables
 
-**État de référence :** branche `main` au commit `8bc409afb1e47c25a5d2769f8d31375064fd3ef0` ; les chapitres 8 à 14 sont intégrés dans `main`. Le chapitre 15 est préparé sur une branche dédiée et proposé en Pull Request.  
+**État de référence :** branche `main` après intégration de la bibliothèque documentaire publique (PR n°29). Le chapitre 7 est intégré par la présente mise à jour documentaire ; les statuts ci-dessous restent des constats de présence, non des validations institutionnelles.
 **Statut du registre :** outil de suivi documentaire, non décision institutionnelle.
 
 ## Légende
@@ -21,7 +21,7 @@
 | 4 — Conception des questionnaires | Dossier présent | Analyse, adaptation, exigences, indicateurs, GSBPM, procédures et modèles | Revue transversale et contrôle des références |
 | 5 — Bases de sondage et échantillonnage | Dossier présent | Analyse, adaptation, exemple de plan, exigences, indicateurs, GSBPM, procédures et modèles | Vérifier les méthodes, formules, exemples et conditions d’application |
 | 6 — Collecte des données | Dossier présent | Analyse, adaptation, exigences, indicateurs, GSBPM, références, 9 procédures et 15 modèles | Relecture technique, harmonisation et contrôle des renvois |
-| 7 — Traitement des données | PR n°13 ouverte | Analyse, adaptation, exigences, indicateurs, procédure et canevas préparés ; contrôle automatique réussi | Revue méthodologique et intégration après décision |
+| 7 — Traitement des données | Dossier méthodologique intégré | Analyse détaillée, adaptation Djibouti, exigences, indicateurs, PROC-07 et canevas documentaires | Revue méthodologique et validation institutionnelle éventuelle |
 | 8 — Pondération | Intégré dans main (PR n°14) | Analyse, adaptation, exigences, indicateurs, PROC-08 et 10 canevas | Revue méthodologique et validation institutionnelle éventuelle |
 | 9 — Analyse statistique | Intégré dans main (PR n°15) | Analyse, adaptation, 26 exigences, 18 indicateurs, PROC-09 et 10 canevas | Revue méthodologique et validation institutionnelle éventuelle |
 | 10 — Diffusion | Intégré dans main (PR n°17) | Analyse, adaptation, 32 exigences, 22 indicateurs, PROC-10 et 12 canevas | Revue méthodologique, confidentialité et validation institutionnelle éventuelle |
