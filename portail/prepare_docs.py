@@ -5,6 +5,7 @@ Les sources restent à leur emplacement dans le dépôt. Seuls les fichiers Mark
 des répertoires explicitement listés sont copiés vers portail/docs/contenus.
 """
 from pathlib import Path
+import re
 import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -61,9 +62,10 @@ def main():
             target = CONTENT / path.relative_to(ROOT)
             target.parent.mkdir(parents=True, exist_ok=True)
             text = path.read_text(encoding="utf-8")
-            text = text.replace(
-                "[MOD-08-cahier-tests-techniques.md](MOD-08-cahier-tests-techniques.md)",
-                "Le canevas de tests techniques est exclu de cette bibliothèque publique."
+            text = re.sub(
+                r"\\[[^\\]]+\\]\\([^)]*MOD-08-cahier-tests-techniques\\.md[^)]*\\)",
+                "Le canevas de tests techniques n'est pas diffusé dans cette bibliothèque publique.",
+                text,
             )
             target.write_text(text, encoding="utf-8")
             copied += 1
@@ -120,6 +122,36 @@ def main():
         "Les fichiers PDF, données, scripts et autres formats ne sont pas inclus dans cette première version.\n",
         encoding="utf-8",
     )
+    resource_lines = [
+        "# Procédures et canevas documentaires",
+        "",
+        "Cette rubrique rassemble les procédures méthodologiques et les canevas documentaires disponibles. "
+        "Ces contenus restent des propositions tant qu'ils n'ont pas fait l'objet d'une validation institutionnelle.",
+        "",
+    ]
+    for relative in [
+        "03-PROCEDURES-METHODOLOGIQUES-INSTAD",
+        "05-OUTILS-ET-CANEVAS",
+        "06-COLLECTE-DES-DONNEES",
+    ]:
+        base = CONTENT / relative
+        if not base.exists():
+            continue
+        for folder in sorted(p for p in base.iterdir() if p.is_dir()):
+            documents = sorted(folder.rglob("*.md"))
+            if not documents:
+                continue
+            resource_lines.extend([f"## {folder.name}", ""])
+            for file in documents:
+                rel = "../" + file.relative_to(DOCS).as_posix()
+                label = file.stem.replace("-", " ").replace("_", " ").capitalize()
+                resource_lines.append(f"- [{label}]({rel})")
+            resource_lines.append("")
+
+    resource_page = DOCS / "ressources" / "index.md"
+    resource_page.parent.mkdir(parents=True, exist_ok=True)
+    resource_page.write_text("\\n".join(resource_lines), encoding="utf-8")
+
     print(f"Préparation terminée : {copied} fichiers Markdown copiés.")
 
 if __name__ == "__main__":
