@@ -5,7 +5,6 @@ Les sources restent à leur emplacement dans le dépôt. Seuls les fichiers Mark
 des répertoires explicitement listés sont copiés vers portail/docs/contenus.
 """
 from pathlib import Path
-import re
 import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,10 +61,9 @@ def main():
             target = CONTENT / path.relative_to(ROOT)
             target.parent.mkdir(parents=True, exist_ok=True)
             text = path.read_text(encoding="utf-8")
-            text = re.sub(
-                r"\\[[^\\]]+\\]\\([^)]*MOD-08-cahier-tests-techniques\\.md[^)]*\\)",
-                "Le canevas de tests techniques n'est pas diffusé dans cette bibliothèque publique.",
-                text,
+            text = text.replace(
+                "[Cahier des tests techniques](MOD-08-cahier-tests-techniques.md)",
+                "Le canevas de tests techniques n'est pas diffusé dans cette bibliothèque publique."
             )
             target.write_text(text, encoding="utf-8")
             copied += 1
