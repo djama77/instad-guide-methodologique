@@ -96,12 +96,12 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 | 9 | Analyse | Dossier intégré dans main (PR n°15) |
 | 10 | Diffusion | Dossier intégré dans main (PR n°17) |
 | 11 | Mesure de l’éducation | Dossier intégré dans main (PR n°18) |
-| 12 | Gouvernance et victimisation criminelle | Dossier intégré dans main (PR de réconciliation) |
-| 13 | Mesure du travail | Dossier intégré dans main (PR de réconciliation) |
+| 12 | Gouvernance et victimisation criminelle | Dossier intégré dans main (PR n°21) |
+| 13 | Mesure du travail | Dossier intégré dans main (PR n°21) |
 | 14 | Mesure du patrimoine | Dossier intégré dans main (PR n°22) |
 | 15 | Intégrer une perspective de genre | Dossier intégré dans main (PR n°23) |
 | 16 | Personnes déplacées de force | Dossier intégré dans main (PR n°24) |
-| 17 | Petits États insulaires en développement | À développer |
+| 17 | Petits États insulaires en développement | Dossier intégré dans main (PR n°25) |
 
 **Important :** « Contenus présents » signifie que des fichiers existent ; cela ne signifie pas que le chapitre est complet, relu, validé ou prêt à être appliqué. Consulter le [registre d’avancement](00-GOUVERNANCE/etat-avancement.md) pour le détail des livrables connus.
 

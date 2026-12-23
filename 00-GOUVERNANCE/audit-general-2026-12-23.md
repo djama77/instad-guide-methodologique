@@ -63,7 +63,7 @@ Le chapitre 6 est autonome dans `06-COLLECTE-DES-DONNEES/`, tandis que les autre
 ### A6 — Contrôle automatisé limité
 **Priorité : élevée.**
 
-Le workflow GitHub Actions vérifie les liens Markdown. Son succès ne contrôle pas la fidélité au manuel ONU, les calculs statistiques, la validité des seuils, les définitions, la conformité juridique, la confidentialité ou la qualité des procédures. Des contrôles complémentaires sont nécessaires : liens, identifiants, formules, références, cohérence des statuts et revue humaine.
+Le workflow GitHub Actions vérifie les liens Markdown. Son succès ne contrôle pas la fidélité au manuel ONU, les calculs statistiques, la validité des seuils, les définitions, la conformité juridique, la confidentialité ou la qualité des procédures. Des contrôles complémentaires relèvent de la revue documentaire : cohérence des concepts, exactitude des références, définitions, unités, dénominateurs, liens internes, identifiants des procédures et modèles, cohérence des statuts et relecture humaine. Le présent audit ne crée pas de programme de tests informatiques.
 
 ## 4. Éléments positifs
 
@@ -253,8 +253,8 @@ Cette classification porte sur la maturité documentaire et les risques à véri
 
 | Priorité | Action transversale | Livrable |
 |---|---|---|
-| P1 | Matrice de traçabilité des indicateurs | Dictionnaire harmonisé des indicateurs |
-| P1 | Contrôle de confidentialité | Grille de validation des produits statistiques |
+| P1 | Harmonisation des indicateurs | Dictionnaire méthodologique harmonisé |
+| P1 | Clarification des règles de confidentialité | Recommandations documentées dans les chapitres concernés |
 | P1 | Vérification des poids et variances | Jeux de tests reproductibles |
 | P1 | Protocoles thématiques sensibles | Fiches sécurité et confidentialité |
 | P2 | Harmonisation des classifications | Tables de correspondance |
@@ -266,4 +266,21 @@ Cette classification porte sur la maturité documentaire et les risques à véri
 
 Le référentiel présente une couverture large des sujets du manuel ONU 2026 et plusieurs précautions méthodologiques importantes. Les principales fragilités restantes concernent moins l'absence de thèmes que la démonstration de la qualité : tests reproductibles, traçabilité des indicateurs, contrôles de confidentialité, vérification des normes et harmonisation des livrables.
 
-La phase suivante doit donc être une **validation technique par tests**, et non une simple réécriture rédactionnelle. Les recommandations du présent audit restent des propositions de travail ; leur adoption relève de l'INSTAD.
+La phase suivante doit rester une **revue documentaire et méthodologique du guide** : compléter les chapitres 1 et 3, examiner les références de la PR n°12, résoudre les observations de la PR n°13, harmoniser les renvois et vérifier les définitions et formules dans leur contexte rédactionnel. Aucun lot logiciel, jeu de données de test ou script R/STATA ne fait partie du périmètre de ce projet. Les recommandations du présent audit restent des propositions de travail ; leur adoption relève de l'INSTAD.
+
+
+## 15. État des Pull Requests au moment de la reprise de l'audit
+
+- **PR n°12 — Références internationales :** ouverte, non fusionnée et fusionnable. La bibliothèque proposée doit être relue source par source avant toute intégration.
+- **PR n°13 — Chapitre 7 :** ouverte, non fusionnée et signalée non fusionnable par GitHub lors du contrôle. Les conflits ou incompatibilités de branche doivent être examinés avant de décider de son intégration.
+- **PR n°23 — Chapitre 15 :** fusionnée.
+- **PR n°27 — Audit général :** ouverte, non fusionnée ; elle porte le présent audit et les mises à jour du suivi.
+- **PR n°28 — Lot de tests techniques :** hors périmètre du guide et à fermer sans fusion.
+
+Les statuts sont ceux observés lors de la reprise de l'audit. Ils devront être rafraîchis avant toute décision de fusion.
+
+## 16. Décision de périmètre
+
+Le dépôt reste un **guide méthodologique documentaire**. Les scripts, données synthétiques et cahiers de tests créés dans la branche du LOT 2 ne sont pas destinés à être intégrés dans `main`. Le LOT 1 est proposé dans la PR n°28, qui doit être fermée sans fusion. Aucun autre lot technique ne doit être créé dans ce projet.
+
+La revue finale porte sur la structure du guide, les contenus des chapitres, les références, les adaptations au contexte djiboutien, les procédures proposées, les canevas et la cohérence éditoriale.
