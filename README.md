@@ -61,6 +61,7 @@ Le manuel porte principalement sur les enquêtes auprès des ménages et des ind
 - [Chapitre 13 — Mesure du travail : dossier méthodologique](02-ANALYSE-DES-18-CHAPITRES/chapitre-13-mesure-travail/README.md)
 - [Chapitre 14 — Mesure du patrimoine : dossier méthodologique intégré](02-ANALYSE-DES-18-CHAPITRES/chapitre-14-mesure-patrimoine/README.md)
 - [Chapitre 15 — Intégrer une perspective de genre : dossier méthodologique](02-ANALYSE-DES-18-CHAPITRES/chapitre-15-perspective-genre/README.md)
+- [Chapitre 16 — Enquêtes auprès des personnes déplacées de force](02-ANALYSE-DES-18-CHAPITRES/chapitre-16-deplacements-forces/README.md)
 
 ### Procédures et outils
 - [Procédures du chapitre 2](03-PROCEDURES-METHODOLOGIQUES-INSTAD/PROC-01-evaluation-besoins/procedure.md)
