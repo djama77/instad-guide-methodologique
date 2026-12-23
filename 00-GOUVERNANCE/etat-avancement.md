@@ -30,8 +30,8 @@
 | 13 — Mesure du travail | Intégré dans main | Analyse, adaptation, 30 exigences, 22 indicateurs, PROC-13 et 12 canevas | Revue méthodologique et validation institutionnelle éventuelle |
 | 14 — Mesure du patrimoine | Intégré dans main (PR n°22) | Analyse, adaptation, 32 exigences, 26 indicateurs, PROC-14 et 12 canevas | Revue méthodologique et validation institutionnelle éventuelle |
 | 15 — Perspective de genre | Intégré dans main (PR n°23) | Analyse, adaptation, exigences, indicateurs, PROC-15 et canevas |
-| 16 — Personnes déplacées de force | Dossier préparé dans la PR en cours | Analyse détaillée, adaptation Djibouti, 38 exigences, 28 indicateurs, PROC-16 et 12 canevas |
-| 17 — Petits États insulaires en développement | À développer | Dossier à construire à partir du chapitre 17 de la source |
+| 16 — Personnes déplacées de force | Intégré dans main (PR n°24) | Analyse détaillée, adaptation Djibouti, 38 exigences, 28 indicateurs, PROC-16 et 12 canevas |
+| 17 — Enquêtes dans les petits États insulaires en développement | Dossier préparé dans la PR en cours | Analyse, adaptation sélective pour Djibouti, 38 exigences, 30 indicateurs, PROC-17 et 12 canevas |
 
 ## Contrôles transversaux à effectuer
 
